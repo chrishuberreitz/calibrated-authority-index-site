@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-11-27T12:30:00Z",
+  "dateModified": "2026-11-29T21:25:17Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-11-27T12:30:00Z"
+    "generated_at": "2026-11-29T21:25:17Z"
   },
   "institutions": [
     {
@@ -271,14 +271,14 @@
       "c3": "Both-split",
       "twilight": true,
       "coded_date": "2026-09-20",
-      "last_changed": "2026-09-20",
-      "revision": 1,
+      "last_changed": "2026-11-29",
+      "revision": 2,
       "quote": "Generative AI tools must not be listed as an author because such tools are unable to assume responsibility for the submitted content or manage copyright and licensing agreements.",
-      "quote_label": "AI policy (re-read live 2026-09-20)",
+      "quote_label": "AI policy (re-read live 2026-11-29)",
       "provenance": {
         "url": "https://taylorandfrancis.com/our-policies/ai-policy/",
         "verify_status": "primary-live-2026-09-20",
-        "note": "Re-code 2026-09-20 after the scan flagged the page as changed. Live re-read confirms every scored provision still stands: authorship bar (quoted); accountability - \"Authors are accountable for the originality, validity, and integrity of the content of their submissions, including the references\"; mandatory disclosure - \"Authors must clearly acknowledge within the article or book any use of Generative AI tools through a statement that includes: the full name of the tool used (with version number), how it was used and the reason for use\"; fabrication bar - \"Taylor & Francis does not permit the use of Generative AI in the creation or manipulation of outputs of research or clinical testing, for example, research results, clinical samples and diagnostic images\", and no \"Synthetic data generation to substitute missing data without robust methodology\"; human verification - text or code generation is barred \"without rigorous revision\"; reviewer bar - \"Peer reviewers must not use artificial intelligence tools to generate manuscript and proposal review reports\". c2_fit=fits holds: permitted uses (copyediting, language refinement, idea generation, literature classification, coding assistance, data visualisation) are all cheaply checkable against a source the author already holds, while what is reserved is the generation of results and clinical images - claims no reader can independently re-derive. No dimension moved; disposition NO-SUBSTANTIVE-CHANGE."
+        "note": "Re-code 2026-09-20 after the scan flagged the page as changed. Live re-read confirms every scored provision still stands: authorship bar (quoted); accountability - \"Authors are accountable for the originality, validity, and integrity of the content of their submissions, including the references\"; mandatory disclosure - \"Authors must clearly acknowledge within the article or book any use of Generative AI tools through a statement that includes: the full name of the tool used (with version number), how it was used and the reason for use\"; fabrication bar - \"Taylor & Francis does not permit the use of Generative AI in the creation or manipulation of outputs of research or clinical testing, for example, research results, clinical samples and diagnostic images\", and no \"Synthetic data generation to substitute missing data without robust methodology\"; human verification - text or code generation is barred \"without rigorous revision\"; reviewer bar - \"Peer reviewers must not use artificial intelligence tools to generate manuscript and proposal review reports\". c2_fit=fits holds: permitted uses (copyediting, language refinement, idea generation, literature classification, coding assistance, data visualisation) are all cheaply checkable against a source the author already holds, while what is reserved is the generation of results and clinical images - claims no reader can independently re-derive. No dimension moved; disposition NO-SUBSTANTIVE-CHANGE. | Re-read live 2026-11-29 after the scan flagged a change. Sentence diff against the 2026-09-27 snapshot shows three edits, all in the editor section: 'Generative AI systems' became 'AI systems' and 'Generative AI tools' became 'AI tools' (twice), so that 'editors must not upload unpublished manuscripts, including any associated files, images, or information into AI tools'. The editor upload bar and the check-with-your-contact rule now cover all AI tools, not only generative ones. Every scored provision and the coded quote stand verbatim. No dimension moved."
       }
     },
     {
@@ -2589,14 +2589,14 @@
       "c3": "Evidential",
       "twilight": false,
       "coded_date": "2026-10-04",
-      "last_changed": null,
-      "revision": 0,
+      "last_changed": "2026-11-29",
+      "revision": 1,
       "quote": "In high-stakes testing, outcomes can have a significant impact on test takers’ educational opportunities. Therefore, human oversight is essential.",
-      "quote_label": "The Duolingo English Test Responsible AI Standards, Duolingo Research Report DRR-26-08 (September 14, 2026), 'The Duolingo English Test'",
+      "quote_label": "The Duolingo English Test Responsible AI Standards, Duolingo Research Report DRR-26-08a (November 23, 2026), 'The Duolingo English Test'; re-read live 2026-11-29",
       "provenance": {
         "url": "https://duolingo-papers.s3.us-east-1.amazonaws.com/other/Duolingo+English+Test+Responsible+AI.pdf",
         "verify_status": "ok (live read 2026-10-04)",
-        "note": "Disconfirmation probe (machine-permitted-where-proof-is-scarce). The DET 'uses AI extensively for test design (e.g., automated generation of test items), measurement (e.g., item parameter estimation and automated scoring of written and spoken responses), and test security'. D1=2: Goal 4 requires documenting AI for validity argument, item creation, calibration and scoring, incl. 'explainable scoring methods'; public Transparency Report. D2=1: Accountability & Transparency principle, but 'This document should not be relied upon or considered legally binding, and may be revised by Duolingo at any time.' No named human accountable per score. D3=1: AI use documented publicly; no per-score labeling. D4=1: test-taker identity verification against impersonation. D5=1: humans are in the loop for item review and proctoring ('Human-in-the-loop AI proctoring protocols require proctor rubrics'), but scoring is validated statistically in aggregate: 'Human raters score writing and speaking samples to build a scored data set against which AI models can be evaluated.' Appeals exist only 'where there is suspicion of test-taker misconduct', not for scores. D6=2: validity-argument framing throughout. c2_fit=partially: the human is reserved for misconduct accusations (identity and behavior, where evidence is contestable per case) while the individual proficiency score — a latent construct with no per-person ground truth — is machine-issued and checked only statistically. That permits machine judgment where individual proof is scarce; it fits only if aggregate statistical validation counts as 'cheap proof'."
+        "note": "Disconfirmation probe (machine-permitted-where-proof-is-scarce). The DET 'uses AI extensively for test design (e.g., automated generation of test items), measurement (e.g., item parameter estimation and automated scoring of written and spoken responses), and test security'. D1=2: Goal 4 requires documenting AI for validity argument, item creation, calibration and scoring, incl. 'explainable scoring methods'; public Transparency Report. D2=1: Accountability & Transparency principle, but 'This document should not be relied upon or considered legally binding, and may be revised by Duolingo at any time.' No named human accountable per score. D3=1: AI use documented publicly; no per-score labeling. D4=1: test-taker identity verification against impersonation. D5=1: humans are in the loop for item review and proctoring ('Human-in-the-loop AI proctoring protocols require proctor rubrics'), but scoring is validated statistically in aggregate: 'Human raters score writing and speaking samples to build a scored data set against which AI models can be evaluated.' Appeals exist only 'where there is suspicion of test-taker misconduct', not for scores. D6=2: validity-argument framing throughout. c2_fit=partially: the human is reserved for misconduct accusations (identity and behavior, where evidence is contestable per case) while the individual proficiency score — a latent construct with no per-person ground truth — is machine-issued and checked only statistically. That permits machine judgment where individual proof is scarce; it fits only if aggregate statistical validation counts as 'cheap proof'. | Re-read live 2026-11-29: the PDF at the same URL is now DRR-26-08a, dated November 23, 2026 (was DRR-26-08, September 14, 2026). Its own Version Notes: 'This fifth 2026 version of the Duolingo English Test Responsible AI Standards has been revised to update 1) standard goals to better articulate system evaluation and human review protocols and 2) references, and to introduce 3) editorial revisions.' The prior snapshot is an unreadable binary capture, so no sentence diff was possible; instead every provision quoted above was re-checked in the new text and all are present verbatim. Goal 1.2 now reads 'Human expert judgments serve as both criteria for AI accuracy and quality assurance. Rubrics are developed, applied by human experts, and revised as new cases emerge.' That formalizes the review protocol, but individual scores are still validated in aggregate and appeals still reach only 'suspicion of test-taker misconduct', so D5 stays 1. No dimension moved."
       }
     },
     {

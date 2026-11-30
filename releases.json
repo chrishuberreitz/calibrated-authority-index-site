@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1415,6 +1415,23 @@
       "auto": true,
       "selection": "ready VERIFY (chrome pass logged 2026-09-09)",
       "prev_verify": "secondary-wayback-2026-07-31 (quote verbatim in capture; live 403 to browser UA 2026-11-01; Chrome unavailable; prior: primary-verified-2026-09-09)"
+    },
+    {
+      "ts": "2026-11-30T12:30:00Z",
+      "date": "2026-11-30",
+      "id": "germany-(bundestag)-—-abgabeno",
+      "name": "Germany (Bundestag) — Abgabenordnung §155(4): fully automated tax assessment, with §88(5) risk-management human-review floor",
+      "category": "add",
+      "rationale": "Germany (Bundestag) — Abgabenordnung §155(4): fully automated tax assessment, with §88(5) risk-management human-review floor is the strongest coded-but-unreleased record in the queue (advisory 7/10: recognition 1 · segment gap 2 · theory 2 · timeliness 2). CA 4/12 with a Enabling posture; it opens the tax-authority segment — no released institution covers it yet; its policy only partially fits the verification-boundary pattern — a boundary case worth having on the record. In the policy's own words: \"Die Finanzbehörden können Steuerfestsetzungen sowie Anrechnungen von Steuerabzugsbeträgen und Vorauszahlungen auf der Grundlage der ihnen vorliegenden Informationen und der Angaben…\". Coded 1 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 7/10 (bar 6)",
+      "score": {
+        "total": 7,
+        "recognition": 1,
+        "segment_gap": 2,
+        "theory": 2,
+        "timeliness": 2
+      }
     }
   ]
 }

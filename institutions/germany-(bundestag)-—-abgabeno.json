@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-11-30",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "germany-(bundestag)-—-abgabeno",
+  "name": "Germany (Bundestag) — Abgabenordnung §155(4): fully automated tax assessment, with §88(5) risk-management human-review floor",
+  "segment": "tax-authority",
+  "url": "https://www.gesetze-im-internet.de/ao_1977/__155.html",
+  "scores": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 0,
+    "D4": 0,
+    "D5": 1,
+    "D6": 1
+  },
+  "ca": 4,
+  "posture": "Enabling",
+  "c2_fit": "partially",
+  "c3": "Evidential",
+  "twilight": false,
+  "coded_date": "2026-11-29",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "Die Finanzbehörden können Steuerfestsetzungen sowie Anrechnungen von Steuerabzugsbeträgen und Vorauszahlungen auf der Grundlage der ihnen vorliegenden Informationen und der Angaben des Steuerpflichtigen ausschließlich automationsgestützt vornehmen, berichtigen, zurücknehmen, widerrufen, aufheben oder ändern, soweit kein Anlass dazu besteht, den Einzelfall durch Amtsträger zu bearbeiten.",
+  "quote_label": "Abgabenordnung (AO) §155 Abs. 4 Satz 1, gesetze-im-internet.de, German original; read live 2026-11-29. Agent gloss, not an official translation: the tax authorities may make, correct, withdraw, revoke, cancel or amend tax assessments exclusively by automated means, on the basis of the information they hold and the taxpayer's declarations, so far as there is no cause for an official to handle the individual case.",
+  "provenance": {
+    "url": "https://www.gesetze-im-internet.de/ao_1977/__155.html",
+    "verify_status": "ok",
+    "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partly holds. A binding administrative act is issued with no human, on the taxpayer's own declarations. §155(4) last sentence: 'Bei vollständig automationsgestütztem Erlass eines Verwaltungsakts gilt die Willensbildung über seinen Erlass und über seine Bekanntgabe im Zeitpunkt des Abschlusses der maschinellen Verarbeitung als abgeschlossen.' The human floor sits in §88(5) (read live at /__88.html): the risk-management system must guarantee 'dass durch Zufallsauswahl eine hinreichende Anzahl von Fällen zur umfassenden Prüfung durch Amtsträger ausgewählt wird', 'die Prüfung der als prüfungsbedürftig ausgesteuerten Sachverhalte durch Amtsträger', that officials can select cases themselves, and 'die regelmäßige Überprüfung der Risikomanagementsysteme auf ihre Zielerfüllung'. The stated reason is cost: 'Dabei soll auch der Grundsatz der Wirtschaftlichkeit der Verwaltung berücksichtigt werden.' So the line is drawn by the economics of checking, which is why c2 is not 'contradicts'. But the default is a machine decision on unchecked claims, with the human as a sampled exception. D1=1: internal periodic review of the system, while outside inspection is barred ('Einzelheiten der Risikomanagementsysteme dürfen nicht veröffentlicht werden, soweit dies die Gleichmäßigkeit und Gesetzmäßigkeit der Besteuerung gefährden könnte'). D2=1: the authority stays the issuer, but will-formation is deemed complete by the machine run and no official is named. D3=0: no duty in these sections to tell the taxpayer the assessment was automated. D4=0. D5=1: sampled and flag-triggered review, plus a taxpayer free-text field (§150(7)) that forces official handling. D6=1: goal-attainment review toward 'gleichmäßige und gesetzmäßige Festsetzung'. Scored on §155(4) and §88(5) only, not the whole code."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/germany-(bundestag)-—-abgabeno",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/germany-(bundestag)-—-abgabeno",
+    "name": "Calibrated Authority rating — Germany (Bundestag) — Abgabenordnung §155(4): fully automated tax assessment, with §88(5) risk-management human-review floor",
+    "datePublished": "2026-11-29",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "Germany (Bundestag) — Abgabenordnung §155(4): fully automated tax assessment, with §88(5) risk-management human-review floor — public generative-AI policy",
+      "url": "https://www.gesetze-im-internet.de/ao_1977/__155.html",
+      "text": "Die Finanzbehörden können Steuerfestsetzungen sowie Anrechnungen von Steuerabzugsbeträgen und Vorauszahlungen auf der Grundlage der ihnen vorliegenden Informationen und der Angaben des Steuerpflichtigen ausschließlich automationsgestützt vornehmen, berichtigen, zurücknehmen, widerrufen, aufheben oder ändern, soweit kein Anlass dazu besteht, den Einzelfall durch Amtsträger zu bearbeiten.",
+      "abstract": "Die Finanzbehörden können Steuerfestsetzungen sowie Anrechnungen von Steuerabzugsbeträgen und Vorauszahlungen auf der Grundlage der ihnen vorliegenden Informationen und der Angaben des Steuerpflichtigen ausschließlich automationsgestützt vornehmen, berichtigen, zurücknehmen, widerrufen, aufheben oder ändern, soweit kein Anlass dazu besteht, den Einzelfall durch Amtsträger zu bearbeiten.",
+      "alternateName": "Abgabenordnung (AO) §155 Abs. 4 Satz 1, gesetze-im-internet.de, German original; read live 2026-11-29. Agent gloss, not an official translation: the tax authorities may make, correct, withdraw, revoke, cancel or amend tax assessments exclusively by automated means, on the basis of the information they hold and the taxpayer's declarations, so far as there is no cause for an official to handle the individual case."
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 4,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 1; D2 Human authorship & accountability: 1; D3 Disclosure & labeling: 0; D4 Synthetic-identity / fabrication prohibition: 0; D5 Human validation in loop: 1; D6 Evidential-trust emphasis: 1. Posture: Enabling. Verification-boundary fit: partially. Trust-logic: Evidential."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-11-30",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

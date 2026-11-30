@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "The Calibrated Authority Index",
   "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-  "version": "2026-11-27",
+  "version": "2026-11-30",
   "creator": {
     "@type": "Person",
     "name": "Chris Huber Reitz",
@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-11-29T21:25:17Z",
+  "dateModified": "2026-11-30T12:30:00Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -89,11 +89,11 @@
   "metadata": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-11-27",
+    "version": "2026-11-30",
     "baseline_date": "2026-06-22",
     "engine_version": "1.0.0",
-    "n": 102,
-    "mean_ca": 9.1,
+    "n": 103,
+    "mean_ca": 9.0,
     "ca_range": [
       3,
       12
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-11-29T21:25:17Z"
+    "generated_at": "2026-11-30T12:30:00Z"
   },
   "institutions": [
     {
@@ -3060,6 +3060,35 @@
         "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
         "verify_status": "ok",
         "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partly holds. Diagnosis is scarce-proof work, and the statute expressly permits AI for it. The conditions are (1) acting within the practitioner's license 'regardless of the use of artificial intelligence', (2) the use is not otherwise prohibited, and (3) the practitioner 'reviews all records created with artificial intelligence' to Texas Medical Board records standards. The guard is license-bound accountability (relational) plus review of the record (cheap proof). It demands no evidence that the diagnostic recommendation is accurate (D6=0). D1=0: no AI provenance or logging duty. D2=2: license scope 'regardless of the use of artificial intelligence'. D3=2: 'must disclose the practitioner's use of that technology to the practitioner's patients'. D4=0. D5=2: review of all AI-created records. D6=0. Enabling posture."
+      }
+    },
+    {
+      "id": "germany-(bundestag)-—-abgabeno",
+      "name": "Germany (Bundestag) — Abgabenordnung §155(4): fully automated tax assessment, with §88(5) risk-management human-review floor",
+      "segment": "tax-authority",
+      "url": "https://www.gesetze-im-internet.de/ao_1977/__155.html",
+      "scores": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 0,
+        "D4": 0,
+        "D5": 1,
+        "D6": 1
+      },
+      "ca": 4,
+      "posture": "Enabling",
+      "c2_fit": "partially",
+      "c3": "Evidential",
+      "twilight": false,
+      "coded_date": "2026-11-29",
+      "last_changed": null,
+      "revision": 0,
+      "quote": "Die Finanzbehörden können Steuerfestsetzungen sowie Anrechnungen von Steuerabzugsbeträgen und Vorauszahlungen auf der Grundlage der ihnen vorliegenden Informationen und der Angaben des Steuerpflichtigen ausschließlich automationsgestützt vornehmen, berichtigen, zurücknehmen, widerrufen, aufheben oder ändern, soweit kein Anlass dazu besteht, den Einzelfall durch Amtsträger zu bearbeiten.",
+      "quote_label": "Abgabenordnung (AO) §155 Abs. 4 Satz 1, gesetze-im-internet.de, German original; read live 2026-11-29. Agent gloss, not an official translation: the tax authorities may make, correct, withdraw, revoke, cancel or amend tax assessments exclusively by automated means, on the basis of the information they hold and the taxpayer's declarations, so far as there is no cause for an official to handle the individual case.",
+      "provenance": {
+        "url": "https://www.gesetze-im-internet.de/ao_1977/__155.html",
+        "verify_status": "ok",
+        "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partly holds. A binding administrative act is issued with no human, on the taxpayer's own declarations. §155(4) last sentence: 'Bei vollständig automationsgestütztem Erlass eines Verwaltungsakts gilt die Willensbildung über seinen Erlass und über seine Bekanntgabe im Zeitpunkt des Abschlusses der maschinellen Verarbeitung als abgeschlossen.' The human floor sits in §88(5) (read live at /__88.html): the risk-management system must guarantee 'dass durch Zufallsauswahl eine hinreichende Anzahl von Fällen zur umfassenden Prüfung durch Amtsträger ausgewählt wird', 'die Prüfung der als prüfungsbedürftig ausgesteuerten Sachverhalte durch Amtsträger', that officials can select cases themselves, and 'die regelmäßige Überprüfung der Risikomanagementsysteme auf ihre Zielerfüllung'. The stated reason is cost: 'Dabei soll auch der Grundsatz der Wirtschaftlichkeit der Verwaltung berücksichtigt werden.' So the line is drawn by the economics of checking, which is why c2 is not 'contradicts'. But the default is a machine decision on unchecked claims, with the human as a sampled exception. D1=1: internal periodic review of the system, while outside inspection is barred ('Einzelheiten der Risikomanagementsysteme dürfen nicht veröffentlicht werden, soweit dies die Gleichmäßigkeit und Gesetzmäßigkeit der Besteuerung gefährden könnte'). D2=1: the authority stays the issuer, but will-formation is deemed complete by the machine run and no official is named. D3=0: no duty in these sections to tell the taxpayer the assessment was automated. D4=0. D5=1: sampled and flag-triggered review, plus a taxpayer free-text field (§150(7)) that forces official handling. D6=1: goal-attainment review toward 'gleichmäßige und gesetzmäßige Festsetzung'. Scored on §155(4) and §88(5) only, not the whole code."
       }
     }
   ]

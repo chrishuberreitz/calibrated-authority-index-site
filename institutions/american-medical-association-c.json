@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-01",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "american-medical-association-c",
+  "name": "American Medical Association CPT Editorial Panel — CPT Appendix S: Taxonomy for AI in Medical Services and Procedures (CPT 2027)",
+  "segment": "medical-coding-standard",
+  "url": "https://www.ama-assn.org/system/files/cpt-appendix-s.pdf",
+  "scores": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 2,
+    "D4": 0,
+    "D5": 1,
+    "D6": 2
+  },
+  "ca": 7,
+  "posture": "Enabling",
+  "c2_fit": "partially",
+  "c3": "Evidential",
+  "twilight": false,
+  "coded_date": "2026-11-29",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "Software is autonomous when the software automatically (without concurrent physician or other QHP involvement) derives parameters and independently generates clinically meaningful interpretations.",
+  "quote_label": "CPT 2027, Appendix S — Taxonomy for Artificial Intelligence in Medical Services and Procedures, 'Autonomous' (AMA PDF, p. 1137); read live 2026-11-29",
+  "provenance": {
+    "url": "https://www.ama-assn.org/system/files/cpt-appendix-s.pdf",
+    "verify_status": "ok",
+    "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partly holds. The code set names a class of software that reaches a diagnosis without a physician reading it: the summary table answers 'Output requires physician or other QHP interpretation and report' with 'Yes' for assistive, 'Conditional' for augmentative and 'No' for autonomous, and Level III software 'automatically initiates management actions' that 'will continue unless a physician or other QHP chooses to intervene'. As the output moves toward interpretation, the human requirement falls and the evidence requirement rises: 'Recommendations for definitive diagnostic conclusions or specific management or interventions should provide clinical utility and have demonstrated validity.' Evidence stands in for the human, so the pattern's human reserve is absent at the top tier while its evidential logic is intact. D1=1: 'Reporting of the derived parameters is essential for transparency and explainability at all autonomous levels' (autonomous tier only). D2=1: software acts 'on behalf of the physician or other qualified health care professional'; Level I 'requires physician or other QHP judgment to either implement or reject'; no accountability clause. D3=2: the appendix is a labeling rule, fixing the terms assistive, augmentative or autonomous in the code descriptor. D4=0. D5=1: graded from required interpretation, to 'a reasonable opportunity to negate the impending action', to oversight 'typically over multiple interventions'. D6=2: 'Assignment of a term from Appendix S requires that the service or procedure demonstrate validity'; augmentative output 'should be validated by equivalence to a metric currently in clinical use'. A separate instrument from the AMA Augmented Intelligence principles already in the corpus (id ama)."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/american-medical-association-c",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/american-medical-association-c",
+    "name": "Calibrated Authority rating — American Medical Association CPT Editorial Panel — CPT Appendix S: Taxonomy for AI in Medical Services and Procedures (CPT 2027)",
+    "datePublished": "2026-11-29",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "American Medical Association CPT Editorial Panel — CPT Appendix S: Taxonomy for AI in Medical Services and Procedures (CPT 2027) — public generative-AI policy",
+      "url": "https://www.ama-assn.org/system/files/cpt-appendix-s.pdf",
+      "text": "Software is autonomous when the software automatically (without concurrent physician or other QHP involvement) derives parameters and independently generates clinically meaningful interpretations.",
+      "abstract": "Software is autonomous when the software automatically (without concurrent physician or other QHP involvement) derives parameters and independently generates clinically meaningful interpretations.",
+      "alternateName": "CPT 2027, Appendix S — Taxonomy for Artificial Intelligence in Medical Services and Procedures, 'Autonomous' (AMA PDF, p. 1137); read live 2026-11-29"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 7,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 1; D2 Human authorship & accountability: 1; D3 Disclosure & labeling: 2; D4 Synthetic-identity / fabrication prohibition: 0; D5 Human validation in loop: 1; D6 Evidential-trust emphasis: 2. Posture: Enabling. Verification-boundary fit: partially. Trust-logic: Evidential."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-01",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

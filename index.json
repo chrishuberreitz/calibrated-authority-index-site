@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "The Calibrated Authority Index",
   "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-  "version": "2026-11-30",
+  "version": "2026-12-01",
   "creator": {
     "@type": "Person",
     "name": "Chris Huber Reitz",
@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-11-30T12:30:00Z",
+  "dateModified": "2026-12-01T12:30:00Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -89,10 +89,10 @@
   "metadata": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-11-30",
+    "version": "2026-12-01",
     "baseline_date": "2026-06-22",
     "engine_version": "1.0.0",
-    "n": 103,
+    "n": 104,
     "mean_ca": 9.0,
     "ca_range": [
       3,
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-11-30T12:30:00Z"
+    "generated_at": "2026-12-01T12:30:00Z"
   },
   "institutions": [
     {
@@ -3089,6 +3089,35 @@
         "url": "https://www.gesetze-im-internet.de/ao_1977/__155.html",
         "verify_status": "ok",
         "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partly holds. A binding administrative act is issued with no human, on the taxpayer's own declarations. §155(4) last sentence: 'Bei vollständig automationsgestütztem Erlass eines Verwaltungsakts gilt die Willensbildung über seinen Erlass und über seine Bekanntgabe im Zeitpunkt des Abschlusses der maschinellen Verarbeitung als abgeschlossen.' The human floor sits in §88(5) (read live at /__88.html): the risk-management system must guarantee 'dass durch Zufallsauswahl eine hinreichende Anzahl von Fällen zur umfassenden Prüfung durch Amtsträger ausgewählt wird', 'die Prüfung der als prüfungsbedürftig ausgesteuerten Sachverhalte durch Amtsträger', that officials can select cases themselves, and 'die regelmäßige Überprüfung der Risikomanagementsysteme auf ihre Zielerfüllung'. The stated reason is cost: 'Dabei soll auch der Grundsatz der Wirtschaftlichkeit der Verwaltung berücksichtigt werden.' So the line is drawn by the economics of checking, which is why c2 is not 'contradicts'. But the default is a machine decision on unchecked claims, with the human as a sampled exception. D1=1: internal periodic review of the system, while outside inspection is barred ('Einzelheiten der Risikomanagementsysteme dürfen nicht veröffentlicht werden, soweit dies die Gleichmäßigkeit und Gesetzmäßigkeit der Besteuerung gefährden könnte'). D2=1: the authority stays the issuer, but will-formation is deemed complete by the machine run and no official is named. D3=0: no duty in these sections to tell the taxpayer the assessment was automated. D4=0. D5=1: sampled and flag-triggered review, plus a taxpayer free-text field (§150(7)) that forces official handling. D6=1: goal-attainment review toward 'gleichmäßige und gesetzmäßige Festsetzung'. Scored on §155(4) and §88(5) only, not the whole code."
+      }
+    },
+    {
+      "id": "american-medical-association-c",
+      "name": "American Medical Association CPT Editorial Panel — CPT Appendix S: Taxonomy for AI in Medical Services and Procedures (CPT 2027)",
+      "segment": "medical-coding-standard",
+      "url": "https://www.ama-assn.org/system/files/cpt-appendix-s.pdf",
+      "scores": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 2,
+        "D4": 0,
+        "D5": 1,
+        "D6": 2
+      },
+      "ca": 7,
+      "posture": "Enabling",
+      "c2_fit": "partially",
+      "c3": "Evidential",
+      "twilight": false,
+      "coded_date": "2026-11-29",
+      "last_changed": null,
+      "revision": 0,
+      "quote": "Software is autonomous when the software automatically (without concurrent physician or other QHP involvement) derives parameters and independently generates clinically meaningful interpretations.",
+      "quote_label": "CPT 2027, Appendix S — Taxonomy for Artificial Intelligence in Medical Services and Procedures, 'Autonomous' (AMA PDF, p. 1137); read live 2026-11-29",
+      "provenance": {
+        "url": "https://www.ama-assn.org/system/files/cpt-appendix-s.pdf",
+        "verify_status": "ok",
+        "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partly holds. The code set names a class of software that reaches a diagnosis without a physician reading it: the summary table answers 'Output requires physician or other QHP interpretation and report' with 'Yes' for assistive, 'Conditional' for augmentative and 'No' for autonomous, and Level III software 'automatically initiates management actions' that 'will continue unless a physician or other QHP chooses to intervene'. As the output moves toward interpretation, the human requirement falls and the evidence requirement rises: 'Recommendations for definitive diagnostic conclusions or specific management or interventions should provide clinical utility and have demonstrated validity.' Evidence stands in for the human, so the pattern's human reserve is absent at the top tier while its evidential logic is intact. D1=1: 'Reporting of the derived parameters is essential for transparency and explainability at all autonomous levels' (autonomous tier only). D2=1: software acts 'on behalf of the physician or other qualified health care professional'; Level I 'requires physician or other QHP judgment to either implement or reject'; no accountability clause. D3=2: the appendix is a labeling rule, fixing the terms assistive, augmentative or autonomous in the code descriptor. D4=0. D5=1: graded from required interpretation, to 'a reasonable opportunity to negate the impending action', to oversight 'typically over multiple interventions'. D6=2: 'Assignment of a term from Appendix S requires that the service or procedure demonstrate validity'; augmentative output 'should be validated by equivalence to a metric currently in clinical use'. A separate instrument from the AMA Augmented Intelligence principles already in the corpus (id ama)."
       }
     }
   ]

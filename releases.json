@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1471,6 +1471,17 @@
       "auto": true,
       "selection": "ready MOVE (re-code observed 2026-11-29)",
       "move_event_ts": "2026-11-29T21:21:35Z"
+    },
+    {
+      "ts": "2026-12-04T12:30:00Z",
+      "date": "2026-12-04",
+      "id": "science-aaas",
+      "name": "Science / AAAS",
+      "category": "verify",
+      "rationale": "Science / AAAS's policy page blocks automated readers (the scan's fetch is refused), so the coded verbatim was verified against the live page in a manual browser pass on 2026-09-04 and is promoted to primary-source-verified. Blocked sources are missing-not-at-random; verified observations keep the Index's coverage honest.",
+      "auto": true,
+      "selection": "ready VERIFY (chrome pass logged 2026-09-04)",
+      "prev_verify": "secondary-wayback-2026-06-14 (quote verbatim in capture; live 403 to browser UA 2026-11-01; Chrome unavailable; prior: primary-verified-2026-09-04)"
     }
   ]
 }

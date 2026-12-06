@@ -20,7 +20,7 @@
     "index_url": "https://calibrated-authority.chrishuberreitz.com/index.json",
     "schema_url": "https://calibrated-authority.chrishuberreitz.com/schema.json",
     "methodology_url": "https://calibrated-authority.chrishuberreitz.com/methodology",
-    "generated_at": "2026-12-04T12:30:00Z"
+    "generated_at": "2026-12-06T21:26:24Z"
   },
   "institutions": [
     {
@@ -153,7 +153,7 @@
       "id": "stanford",
       "name": "Stanford University",
       "segment": "university",
-      "ca": 9,
+      "ca": 11,
       "url": "https://communitystandards.stanford.edu/generative-ai-policy-guidance",
       "page": "/institutions/stanford",
       "atom": "/institutions/stanford.json"
@@ -700,7 +700,7 @@
     },
     {
       "id": "english-wikipedia-—-writing-ar",
-      "name": "English Wikipedia — Writing articles with large language models (content guideline)",
+      "name": "English Wikipedia — Writing articles with large language models (policy)",
       "segment": "encyclopedia-community",
       "ca": 7,
       "url": "https://en.wikipedia.org/wiki/Wikipedia:Writing_articles_with_large_language_models",
@@ -774,8 +774,8 @@
       "id": "qemu-project-—-code-provenance",
       "name": "QEMU Project — Code provenance: Use of AI-generated content",
       "segment": "open-source-software",
-      "ca": 8,
-      "url": "https://www.qemu.org/docs/master/devel/code-provenance.html",
+      "ca": 11,
+      "url": "https://www.qemu.org/docs/master/devel/llm-usage.html",
       "page": "/institutions/qemu-project-—-code-provenance",
       "atom": "/institutions/qemu-project-—-code-provenance.json"
     },

@@ -1,6 +1,93 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-06",
   "moves": [
+    {
+      "date": "2026-12-06",
+      "institution": "Stanford University",
+      "id": "stanford",
+      "kind": "changed",
+      "headline": "Stanford University policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-06",
+      "institution": "Council of Science Editors",
+      "id": "cse",
+      "kind": "changed",
+      "headline": "Council of Science Editors policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-06",
+      "institution": "USPTO — Revised Inventorship Guidance for AI-Assisted Inventions (Nov 2025; rescinds Feb 2024 guidance)",
+      "id": "uspto",
+      "kind": "changed",
+      "headline": "USPTO — Revised Inventorship Guidance for AI-Assisted Inventions (Nov 2025; rescinds Feb 2024 guidance) policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-06",
+      "institution": "Annals of Mathematics (Princeton University & IAS)",
+      "id": "annals-mathematics",
+      "kind": "changed",
+      "headline": "Annals of Mathematics (Princeton University & IAS) policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-06",
+      "institution": "English Wikipedia — Writing articles with large language models (content guideline)",
+      "id": "english-wikipedia-—-writing-ar",
+      "kind": "changed",
+      "headline": "English Wikipedia — Writing articles with large language models (content guideline) policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-06",
+      "institution": "QEMU Project — Code provenance: Use of AI-generated content",
+      "id": "qemu-project-—-code-provenance",
+      "kind": "changed",
+      "headline": "QEMU Project — Code provenance: Use of AI-generated content policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-06",
+      "institution": "Stanford University",
+      "id": "stanford",
+      "kind": "recoded",
+      "headline": "Stanford University re-coded",
+      "detail": "Verdict moved on re-read of the live policy.",
+      "delta": "CA 9 → 11",
+      "change_type": "SUPERSEDE",
+      "disposition": "SUBSTANTIVE"
+    },
+    {
+      "date": "2026-12-06",
+      "institution": "English Wikipedia — Writing articles with large language models (policy)",
+      "id": "english-wikipedia-—-writing-ar",
+      "kind": "recoded",
+      "headline": "English Wikipedia — Writing articles with large language models (policy) re-coded",
+      "detail": "Verdict moved on re-read of the live policy.",
+      "delta": "CA 7 → 7",
+      "change_type": "FORMALIZE",
+      "disposition": "SUBSTANTIVE"
+    },
+    {
+      "date": "2026-12-06",
+      "institution": "QEMU Project — Code provenance: Use of AI-generated content",
+      "id": "qemu-project-—-code-provenance",
+      "kind": "recoded",
+      "headline": "QEMU Project — Code provenance: Use of AI-generated content re-coded",
+      "detail": "Verdict moved on re-read of the live policy.",
+      "delta": "CA 8 → 11",
+      "change_type": "LOOSEN",
+      "disposition": "SUBSTANTIVE"
+    },
     {
       "date": "2026-11-29",
       "institution": "Taylor & Francis",

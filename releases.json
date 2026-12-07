@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1482,6 +1482,23 @@
       "auto": true,
       "selection": "ready VERIFY (chrome pass logged 2026-09-04)",
       "prev_verify": "secondary-wayback-2026-06-14 (quote verbatim in capture; live 403 to browser UA 2026-11-01; Chrome unavailable; prior: primary-verified-2026-09-04)"
+    },
+    {
+      "ts": "2026-12-07T12:30:00Z",
+      "date": "2026-12-07",
+      "id": "fannie-mae-—-selling-guide-b3-",
+      "name": "Fannie Mae — Selling Guide B3-2-01: General Information on DU (Desktop Underwriter automated underwriting)",
+      "category": "add",
+      "rationale": "Fannie Mae — Selling Guide B3-2-01: General Information on DU (Desktop Underwriter automated underwriting) is the strongest coded-but-unreleased record in the queue (advisory 7/10: recognition 1 · segment gap 2 · theory 2 · timeliness 2). CA 6/12 with a Enabling posture; it opens the financial-services segment — no released institution covers it yet; its policy only partially fits the verification-boundary pattern — a boundary case worth having on the record. In the policy's own words: \"DU evaluates mortgage delinquency risk and arrives at an underwriting recommendation by relying on a comprehensive examination of the primary and contributory risk factors in a mor…\". Coded 1 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 7/10 (bar 6)",
+      "score": {
+        "total": 7,
+        "recognition": 1,
+        "segment_gap": 2,
+        "theory": 2,
+        "timeliness": 2
+      }
     }
   ]
 }

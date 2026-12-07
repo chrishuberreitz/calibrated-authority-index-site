@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-07",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "fannie-mae-—-selling-guide-b3-",
+  "name": "Fannie Mae — Selling Guide B3-2-01: General Information on DU (Desktop Underwriter automated underwriting)",
+  "segment": "financial-services",
+  "url": "https://selling-guide.fanniemae.com/sel/b3-2-01/general-information-du",
+  "scores": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 0,
+    "D4": 0,
+    "D5": 1,
+    "D6": 2
+  },
+  "ca": 6,
+  "posture": "Enabling",
+  "c2_fit": "partially",
+  "c3": "Evidential",
+  "twilight": false,
+  "coded_date": "2026-12-06",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "DU evaluates mortgage delinquency risk and arrives at an underwriting recommendation by relying on a comprehensive examination of the primary and contributory risk factors in a mortgage application.",
+  "quote_label": "Fannie Mae Selling Guide, B3-2-01 General Information on DU (04/01/2026), read live 2026-12-06",
+  "provenance": {
+    "url": "https://selling-guide.fanniemae.com/sel/b3-2-01/general-information-du",
+    "verify_status": "primary-live-2026-12-06",
+    "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partly holds. The per-case call that cannot be checked at decision time (future delinquency) is the machine's, and it gates delivery: 'If the resubmission to DU results in an “ineligible” recommendation, the mortgage loan may not be delivered to Fannie Mae.' The human floor sits on the cheap-to-check inputs: the lender must 'confirm the accuracy of the data it submits', 'review the credit report', and 'employ prudent underwriting judgment'. Per-case proof is replaced by population evidence: 'DU uses validated, statistically significant variables that have been shown to be predictive of mortgage delinquency across all groups' (D6=2). Same shape as AMA CPT Appendix S: evidence stands in for the human. Not a generative-AI policy; an automated-decision rule."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/fannie-mae-—-selling-guide-b3-",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/fannie-mae-—-selling-guide-b3-",
+    "name": "Calibrated Authority rating — Fannie Mae — Selling Guide B3-2-01: General Information on DU (Desktop Underwriter automated underwriting)",
+    "datePublished": "2026-12-06",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "Fannie Mae — Selling Guide B3-2-01: General Information on DU (Desktop Underwriter automated underwriting) — public generative-AI policy",
+      "url": "https://selling-guide.fanniemae.com/sel/b3-2-01/general-information-du",
+      "text": "DU evaluates mortgage delinquency risk and arrives at an underwriting recommendation by relying on a comprehensive examination of the primary and contributory risk factors in a mortgage application.",
+      "abstract": "DU evaluates mortgage delinquency risk and arrives at an underwriting recommendation by relying on a comprehensive examination of the primary and contributory risk factors in a mortgage application.",
+      "alternateName": "Fannie Mae Selling Guide, B3-2-01 General Information on DU (04/01/2026), read live 2026-12-06"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 6,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 1; D2 Human authorship & accountability: 2; D3 Disclosure & labeling: 0; D4 Synthetic-identity / fabrication prohibition: 0; D5 Human validation in loop: 1; D6 Evidential-trust emphasis: 2. Posture: Enabling. Verification-boundary fit: partially. Trust-logic: Evidential."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-07",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

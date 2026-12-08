@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1490,6 +1490,23 @@
       "name": "Fannie Mae — Selling Guide B3-2-01: General Information on DU (Desktop Underwriter automated underwriting)",
       "category": "add",
       "rationale": "Fannie Mae — Selling Guide B3-2-01: General Information on DU (Desktop Underwriter automated underwriting) is the strongest coded-but-unreleased record in the queue (advisory 7/10: recognition 1 · segment gap 2 · theory 2 · timeliness 2). CA 6/12 with a Enabling posture; it opens the financial-services segment — no released institution covers it yet; its policy only partially fits the verification-boundary pattern — a boundary case worth having on the record. In the policy's own words: \"DU evaluates mortgage delinquency risk and arrives at an underwriting recommendation by relying on a comprehensive examination of the primary and contributory risk factors in a mor…\". Coded 1 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 7/10 (bar 6)",
+      "score": {
+        "total": 7,
+        "recognition": 1,
+        "segment_gap": 2,
+        "theory": 2,
+        "timeliness": 2
+      }
+    },
+    {
+      "ts": "2026-12-08T12:30:00Z",
+      "date": "2026-12-08",
+      "id": "nih-—-not-od-23-149:-use-of-ge",
+      "name": "NIH — NOT-OD-23-149: Use of Generative AI Technologies Is Prohibited for the NIH Peer Review Process",
+      "category": "add",
+      "rationale": "NIH — NOT-OD-23-149: Use of Generative AI Technologies Is Prohibited for the NIH Peer Review Process is the strongest coded-but-unreleased record in the queue (advisory 7/10: recognition 1 · segment gap 2 · theory 2 · timeliness 2). CA 7/12 with a Prohibitive posture; it opens the research-funder segment — no released institution covers it yet; its policy only partially fits the verification-boundary pattern — a boundary case worth having on the record. In the policy's own words: \"the NIH prohibits NIH scientific peer reviewers from using natural language processors, large language models, or other generative Artificial Intelligence (AI) technologies for ana…\". Coded 2 day(s) ago.",
       "auto": true,
       "selection": "best ADD 7/10 (bar 6)",
       "score": {

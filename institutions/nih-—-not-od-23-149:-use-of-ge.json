@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-08",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "nih-—-not-od-23-149:-use-of-ge",
+  "name": "NIH — NOT-OD-23-149: Use of Generative AI Technologies Is Prohibited for the NIH Peer Review Process",
+  "segment": "research-funder",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html",
+  "scores": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 1,
+    "D4": 1,
+    "D5": 2,
+    "D6": 0
+  },
+  "ca": 7,
+  "posture": "Prohibitive",
+  "c2_fit": "partially",
+  "c3": "Relational",
+  "twilight": false,
+  "coded_date": "2026-12-06",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "the NIH prohibits NIH scientific peer reviewers from using natural language processors, large language models, or other generative Artificial Intelligence (AI) technologies for analyzing and formulating peer review critiques for grant applications and R&D contract proposals.",
+  "quote_label": "NIH Notice NOT-OD-23-149 (release date June 23, 2023), Purpose; read live 2026-12-06",
+  "provenance": {
+    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html",
+    "verify_status": "primary-live-2026-12-06",
+    "note": "Segment gap (research-funder). The judgment reserved — scoring grant promise — is scarce-proof, so the line lands where the thesis predicts, but the stated reason is confidentiality ('AI tools have no guarantee of where data are being sent, saved, viewed, or used in the future'), not verification; hence c2 partially, c3 Relational, D6=0. D1=1: signed Security, Confidentiality and Nondisclosure Agreement certification. D3=1: accessibility technology must be communicated to the DFO prior to use."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/nih-—-not-od-23-149:-use-of-ge",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/nih-—-not-od-23-149:-use-of-ge",
+    "name": "Calibrated Authority rating — NIH — NOT-OD-23-149: Use of Generative AI Technologies Is Prohibited for the NIH Peer Review Process",
+    "datePublished": "2026-12-06",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "NIH — NOT-OD-23-149: Use of Generative AI Technologies Is Prohibited for the NIH Peer Review Process — public generative-AI policy",
+      "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html",
+      "text": "the NIH prohibits NIH scientific peer reviewers from using natural language processors, large language models, or other generative Artificial Intelligence (AI) technologies for analyzing and formulating peer review critiques for grant applications and R&D contract proposals.",
+      "abstract": "the NIH prohibits NIH scientific peer reviewers from using natural language processors, large language models, or other generative Artificial Intelligence (AI) technologies for analyzing and formulating peer review critiques for grant applications and R&D contract proposals.",
+      "alternateName": "NIH Notice NOT-OD-23-149 (release date June 23, 2023), Purpose; read live 2026-12-06"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 7,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 1; D2 Human authorship & accountability: 2; D3 Disclosure & labeling: 1; D4 Synthetic-identity / fabrication prohibition: 1; D5 Human validation in loop: 2; D6 Evidential-trust emphasis: 0. Posture: Prohibitive. Verification-boundary fit: partially. Trust-logic: Relational."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-08",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

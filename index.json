@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "The Calibrated Authority Index",
   "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-  "version": "2026-12-08",
+  "version": "2026-12-09",
   "creator": {
     "@type": "Person",
     "name": "Chris Huber Reitz",
@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-12-08T12:30:01Z",
+  "dateModified": "2026-12-09T12:30:00Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -89,11 +89,11 @@
   "metadata": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-08",
+    "version": "2026-12-09",
     "baseline_date": "2026-06-22",
     "engine_version": "1.0.0",
-    "n": 106,
-    "mean_ca": 9.0,
+    "n": 107,
+    "mean_ca": 8.9,
     "ca_range": [
       3,
       12
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-12-08T12:30:01Z"
+    "generated_at": "2026-12-09T12:30:00Z"
   },
   "institutions": [
     {
@@ -3176,6 +3176,35 @@
         "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html",
         "verify_status": "primary-live-2026-12-06",
         "note": "Segment gap (research-funder). The judgment reserved — scoring grant promise — is scarce-proof, so the line lands where the thesis predicts, but the stated reason is confidentiality ('AI tools have no guarantee of where data are being sent, saved, viewed, or used in the future'), not verification; hence c2 partially, c3 Relational, D6=0. D1=1: signed Security, Confidentiality and Nondisclosure Agreement certification. D3=1: accessibility technology must be communicated to the DFO prior to use."
+      }
+    },
+    {
+      "id": "sweden-(riksdag)-—-förvaltning",
+      "name": "Sweden (Riksdag) — Förvaltningslag (2017:900) §28: decisions may be made automatically (automatiserat)",
+      "segment": "gov-administration",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forvaltningslag-2017900_sfs-2017-900/",
+      "scores": {
+        "D1": 1,
+        "D2": 0,
+        "D3": 0,
+        "D4": 0,
+        "D5": 1,
+        "D6": 1
+      },
+      "ca": 3,
+      "posture": "Enabling",
+      "c2_fit": "contradicts",
+      "c3": "Evidential",
+      "twilight": false,
+      "coded_date": "2026-12-06",
+      "last_changed": null,
+      "revision": 0,
+      "quote": "Ett beslut kan fattas av en befattningshavare ensam eller av flera gemensamt eller automatiserat.",
+      "quote_label": "Förvaltningslag (2017:900) 28 § (riksdagen.se, read live 2026-12-06). Agent gloss: 'A decision may be made by an official alone, by several jointly, or automatically.'",
+      "provenance": {
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forvaltningslag-2017900_sfs-2017-900/",
+        "verify_status": "primary-live-2026-12-06",
+        "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: does not hold. §28 permits automated decisions across all administrative decision-making with no line drawn by verifiability, no stated rationale, no human-review floor, and no disclosure duty (D2=0, D3=0). Guards are general and ex post: §32 reasons ('vilka föreskrifter som har tillämpats och vilka omständigheter som har varit avgörande'), §37–38 the authority may/must change a decision it finds incorrect, and appeal (D5=1, D6=1). Contrast Germany AO §155(4) (coded partially: line justified by cost of checking). CA 3 ties the corpus floor."
       }
     }
   ]

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-09",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "sweden-(riksdag)-—-förvaltning",
+  "name": "Sweden (Riksdag) — Förvaltningslag (2017:900) §28: decisions may be made automatically (automatiserat)",
+  "segment": "gov-administration",
+  "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forvaltningslag-2017900_sfs-2017-900/",
+  "scores": {
+    "D1": 1,
+    "D2": 0,
+    "D3": 0,
+    "D4": 0,
+    "D5": 1,
+    "D6": 1
+  },
+  "ca": 3,
+  "posture": "Enabling",
+  "c2_fit": "contradicts",
+  "c3": "Evidential",
+  "twilight": false,
+  "coded_date": "2026-12-06",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "Ett beslut kan fattas av en befattningshavare ensam eller av flera gemensamt eller automatiserat.",
+  "quote_label": "Förvaltningslag (2017:900) 28 § (riksdagen.se, read live 2026-12-06). Agent gloss: 'A decision may be made by an official alone, by several jointly, or automatically.'",
+  "provenance": {
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forvaltningslag-2017900_sfs-2017-900/",
+    "verify_status": "primary-live-2026-12-06",
+    "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: does not hold. §28 permits automated decisions across all administrative decision-making with no line drawn by verifiability, no stated rationale, no human-review floor, and no disclosure duty (D2=0, D3=0). Guards are general and ex post: §32 reasons ('vilka föreskrifter som har tillämpats och vilka omständigheter som har varit avgörande'), §37–38 the authority may/must change a decision it finds incorrect, and appeal (D5=1, D6=1). Contrast Germany AO §155(4) (coded partially: line justified by cost of checking). CA 3 ties the corpus floor."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/sweden-(riksdag)-—-förvaltning",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/sweden-(riksdag)-—-förvaltning",
+    "name": "Calibrated Authority rating — Sweden (Riksdag) — Förvaltningslag (2017:900) §28: decisions may be made automatically (automatiserat)",
+    "datePublished": "2026-12-06",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "Sweden (Riksdag) — Förvaltningslag (2017:900) §28: decisions may be made automatically (automatiserat) — public generative-AI policy",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forvaltningslag-2017900_sfs-2017-900/",
+      "text": "Ett beslut kan fattas av en befattningshavare ensam eller av flera gemensamt eller automatiserat.",
+      "abstract": "Ett beslut kan fattas av en befattningshavare ensam eller av flera gemensamt eller automatiserat.",
+      "alternateName": "Förvaltningslag (2017:900) 28 § (riksdagen.se, read live 2026-12-06). Agent gloss: 'A decision may be made by an official alone, by several jointly, or automatically.'"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 3,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 1; D2 Human authorship & accountability: 0; D3 Disclosure & labeling: 0; D4 Synthetic-identity / fabrication prohibition: 0; D5 Human validation in loop: 1; D6 Evidential-trust emphasis: 1. Posture: Enabling. Verification-boundary fit: contradicts. Trust-logic: Evidential."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-09",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

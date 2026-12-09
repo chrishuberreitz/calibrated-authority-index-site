@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1514,6 +1514,23 @@
         "recognition": 1,
         "segment_gap": 2,
         "theory": 2,
+        "timeliness": 2
+      }
+    },
+    {
+      "ts": "2026-12-09T12:30:00Z",
+      "date": "2026-12-09",
+      "id": "sweden-(riksdag)-—-förvaltning",
+      "name": "Sweden (Riksdag) — Förvaltningslag (2017:900) §28: decisions may be made automatically (automatiserat)",
+      "category": "add",
+      "rationale": "Sweden (Riksdag) — Förvaltningslag (2017:900) §28: decisions may be made automatically (automatiserat) is the strongest coded-but-unreleased record in the queue (advisory 7/10: recognition 1 · segment gap 1 · theory 3 · timeliness 2). CA 3/12 with a Enabling posture; it thickens the thin gov-administration segment (only 1 released so far); its policy contradicts the verification-boundary pattern — deviations are the records that test the claim. In the policy's own words: \"Ett beslut kan fattas av en befattningshavare ensam eller av flera gemensamt eller automatiserat.\". Coded 3 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 7/10 (bar 6)",
+      "score": {
+        "total": 7,
+        "recognition": 1,
+        "segment_gap": 1,
+        "theory": 3,
         "timeliness": 2
       }
     }

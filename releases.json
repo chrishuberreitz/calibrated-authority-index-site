@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1531,6 +1531,23 @@
         "recognition": 1,
         "segment_gap": 1,
         "theory": 3,
+        "timeliness": 2
+      }
+    },
+    {
+      "ts": "2026-12-10T12:30:00Z",
+      "date": "2026-12-10",
+      "id": "nsf-—-notice-to-research-commu",
+      "name": "NSF — Notice to Research Community: Use of Generative AI Technology in the NSF Merit Review Process",
+      "category": "add",
+      "rationale": "NSF — Notice to Research Community: Use of Generative AI Technology in the NSF Merit Review Process is the strongest coded-but-unreleased record in the queue (advisory 6/10: recognition 1 · segment gap 1 · theory 2 · timeliness 2). CA 6/12 with a Balanced posture; it thickens the thin research-funder segment (only 1 released so far); its policy only partially fits the verification-boundary pattern — a boundary case worth having on the record. In the policy's own words: \"NSF reviewers are prohibited from uploading any content from proposals, review information and related records to non-approved generative AI tools.\". Coded 4 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 6/10 (bar 6)",
+      "score": {
+        "total": 6,
+        "recognition": 1,
+        "segment_gap": 1,
+        "theory": 2,
         "timeliness": 2
       }
     }

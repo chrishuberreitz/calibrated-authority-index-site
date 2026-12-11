@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1550,6 +1550,17 @@
         "theory": 2,
         "timeliness": 2
       }
+    },
+    {
+      "ts": "2026-12-11T12:30:01Z",
+      "date": "2026-12-11",
+      "id": "stanford",
+      "name": "Stanford University",
+      "category": "move",
+      "rationale": "Stanford University changed its policy and the change is re-coded: SUPERSEDE (SUBSTANTIVE), CA 9 -> 11, revision 2, observed 2026-12-06. The policy's own stated effective date is 2026-10-15. Generative AI Policy Guidance for Academic Use. A live institution's policy moving is the strongest beat the Index logs — the longitudinal record is the point.",
+      "auto": true,
+      "selection": "ready MOVE (re-code observed 2026-12-06)",
+      "move_event_ts": "2026-12-06T21:22:27Z"
     }
   ]
 }

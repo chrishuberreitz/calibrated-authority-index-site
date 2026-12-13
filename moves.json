@@ -1,6 +1,80 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-13",
   "moves": [
+    {
+      "date": "2026-12-13",
+      "institution": "Reuters Institute (Oxford)",
+      "id": "reuters-institute",
+      "kind": "changed",
+      "headline": "Reuters Institute (Oxford) policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-13",
+      "institution": "MIT",
+      "id": "mit",
+      "kind": "changed",
+      "headline": "MIT policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-13",
+      "institution": "World Association of Medical Editors",
+      "id": "wame",
+      "kind": "changed",
+      "headline": "World Association of Medical Editors policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-13",
+      "institution": "Council of Science Editors",
+      "id": "cse",
+      "kind": "changed",
+      "headline": "Council of Science Editors policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-13",
+      "institution": "Reuters (news agency)",
+      "id": "reuters-news",
+      "kind": "changed",
+      "headline": "Reuters (news agency) policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-13",
+      "institution": "University of California, Berkeley",
+      "id": "uc-berkeley",
+      "kind": "changed",
+      "headline": "University of California, Berkeley policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-13",
+      "institution": "USPTO — Revised Inventorship Guidance for AI-Assisted Inventions (Nov 2025; rescinds Feb 2024 guidance)",
+      "id": "uspto",
+      "kind": "changed",
+      "headline": "USPTO — Revised Inventorship Guidance for AI-Assisted Inventions (Nov 2025; rescinds Feb 2024 guidance) policy text changed",
+      "detail": "Source text moved since last scan; re-code queued.",
+      "delta": ""
+    },
+    {
+      "date": "2026-12-13",
+      "institution": "University of California, Berkeley",
+      "id": "uc-berkeley",
+      "kind": "recoded",
+      "headline": "University of California, Berkeley re-coded",
+      "detail": "Verdict moved on re-read of the live policy.",
+      "delta": "CA 7 → 7",
+      "change_type": "OTHER",
+      "disposition": "NO-SUBSTANTIVE-CHANGE"
+    },
     {
       "date": "2026-12-06",
       "institution": "Stanford University",

@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "The Calibrated Authority Index",
   "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-  "version": "2026-12-11",
+  "version": "2026-12-14",
   "creator": {
     "@type": "Person",
     "name": "Chris Huber Reitz",
@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-12-13T21:24:56Z",
+  "dateModified": "2026-12-14T12:30:00Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -89,10 +89,10 @@
   "metadata": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-11",
+    "version": "2026-12-14",
     "baseline_date": "2026-06-22",
     "engine_version": "1.0.0",
-    "n": 108,
+    "n": 109,
     "mean_ca": 8.9,
     "ca_range": [
       3,
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-12-13T21:24:56Z"
+    "generated_at": "2026-12-14T12:30:00Z"
   },
   "institutions": [
     {
@@ -3234,6 +3234,35 @@
         "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forvaltningslag-2017900_sfs-2017-900/",
         "verify_status": "primary-live-2026-12-06",
         "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: does not hold. §28 permits automated decisions across all administrative decision-making with no line drawn by verifiability, no stated rationale, no human-review floor, and no disclosure duty (D2=0, D3=0). Guards are general and ex post: §32 reasons ('vilka föreskrifter som har tillämpats och vilka omständigheter som har varit avgörande'), §37–38 the authority may/must change a decision it finds incorrect, and appeal (D5=1, D6=1). Contrast Germany AO §155(4) (coded partially: line justified by cost of checking). CA 3 ties the corpus floor."
+      }
+    },
+    {
+      "id": "fda-(cdrh)-—-de-novo-den180001",
+      "name": "FDA (CDRH) — De Novo DEN180001: IDx-DR autonomous AI diagnostic system (decision summary)",
+      "segment": "healthcare-regulator",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
+      "scores": {
+        "D1": 2,
+        "D2": 1,
+        "D3": 2,
+        "D4": 0,
+        "D5": 1,
+        "D6": 2
+      },
+      "ca": 8,
+      "posture": "Enabling",
+      "c2_fit": "partially",
+      "c3": "Evidential",
+      "twilight": false,
+      "coded_date": "2026-12-13",
+      "last_changed": null,
+      "revision": 0,
+      "quote": "In this clinical study, the IDx-DR System was able to achieve sufficient performance when compared to the highest quality reference standard as determined by the FPRC, met predetermined sensitivity and specificity standards for the autonomous detection of more than mild DR or DME in people with diabetes but no history of DR in primary care settings.",
+      "quote_label": "FDA De Novo Summary DEN180001, Summary of Clinical Information (accessdata.fda.gov PDF, read live 2026-12-13)",
+      "provenance": {
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
+        "verify_status": "primary-live-2026-12-13",
+        "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partially holds. FDA permits autonomous diagnosis with no clinician read of the images — per-case proof stays scarce. But the permission is bought with population-level proof made cheap ahead of time: prespecified sensitivity/specificity thresholds (85.0% / 82.5%) against a reading-center reference standard, a precision study, and special controls requiring 'confidence intervals for each performance metric' (D6=2) and 'full characterization of technical parameters of the software, including algorithm(s)' (D1=2). Scope is fenced to one disease; labeling must warn 'the device provides a screening diagnosis only' (D3=2). Human role is downstream: 'Physicians should review IDx-DR results and advise patients of recommended referrals' (D2=1, D5=1). No fabrication/identity provisions (D4=0). Reading: the line tracks verification economics at the population level, not the case level."
       }
     }
   ]

@@ -6,8 +6,8 @@
   "dataset": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-11",
-    "n": 108,
+    "version": "2026-12-14",
+    "n": 109,
     "mean_ca": 8.9,
     "ca_range": [
       3,
@@ -20,7 +20,7 @@
     "index_url": "https://calibrated-authority.chrishuberreitz.com/index.json",
     "schema_url": "https://calibrated-authority.chrishuberreitz.com/schema.json",
     "methodology_url": "https://calibrated-authority.chrishuberreitz.com/methodology",
-    "generated_at": "2026-12-13T21:24:56Z"
+    "generated_at": "2026-12-14T12:30:00Z"
   },
   "institutions": [
     {
@@ -994,6 +994,15 @@
       "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forvaltningslag-2017900_sfs-2017-900/",
       "page": "/institutions/sweden-(riksdag)-—-förvaltning",
       "atom": "/institutions/sweden-(riksdag)-—-förvaltning.json"
+    },
+    {
+      "id": "fda-(cdrh)-—-de-novo-den180001",
+      "name": "FDA (CDRH) — De Novo DEN180001: IDx-DR autonomous AI diagnostic system (decision summary)",
+      "segment": "healthcare-regulator",
+      "ca": 8,
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
+      "page": "/institutions/fda-(cdrh)-—-de-novo-den180001",
+      "atom": "/institutions/fda-(cdrh)-—-de-novo-den180001.json"
     }
   ]
 }

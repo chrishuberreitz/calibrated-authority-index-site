@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-14",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "fda-(cdrh)-—-de-novo-den180001",
+  "name": "FDA (CDRH) — De Novo DEN180001: IDx-DR autonomous AI diagnostic system (decision summary)",
+  "segment": "healthcare-regulator",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
+  "scores": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 2,
+    "D4": 0,
+    "D5": 1,
+    "D6": 2
+  },
+  "ca": 8,
+  "posture": "Enabling",
+  "c2_fit": "partially",
+  "c3": "Evidential",
+  "twilight": false,
+  "coded_date": "2026-12-13",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "In this clinical study, the IDx-DR System was able to achieve sufficient performance when compared to the highest quality reference standard as determined by the FPRC, met predetermined sensitivity and specificity standards for the autonomous detection of more than mild DR or DME in people with diabetes but no history of DR in primary care settings.",
+  "quote_label": "FDA De Novo Summary DEN180001, Summary of Clinical Information (accessdata.fda.gov PDF, read live 2026-12-13)",
+  "provenance": {
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
+    "verify_status": "primary-live-2026-12-13",
+    "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partially holds. FDA permits autonomous diagnosis with no clinician read of the images — per-case proof stays scarce. But the permission is bought with population-level proof made cheap ahead of time: prespecified sensitivity/specificity thresholds (85.0% / 82.5%) against a reading-center reference standard, a precision study, and special controls requiring 'confidence intervals for each performance metric' (D6=2) and 'full characterization of technical parameters of the software, including algorithm(s)' (D1=2). Scope is fenced to one disease; labeling must warn 'the device provides a screening diagnosis only' (D3=2). Human role is downstream: 'Physicians should review IDx-DR results and advise patients of recommended referrals' (D2=1, D5=1). No fabrication/identity provisions (D4=0). Reading: the line tracks verification economics at the population level, not the case level."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/fda-(cdrh)-—-de-novo-den180001",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/fda-(cdrh)-—-de-novo-den180001",
+    "name": "Calibrated Authority rating — FDA (CDRH) — De Novo DEN180001: IDx-DR autonomous AI diagnostic system (decision summary)",
+    "datePublished": "2026-12-13",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "FDA (CDRH) — De Novo DEN180001: IDx-DR autonomous AI diagnostic system (decision summary) — public generative-AI policy",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
+      "text": "In this clinical study, the IDx-DR System was able to achieve sufficient performance when compared to the highest quality reference standard as determined by the FPRC, met predetermined sensitivity and specificity standards for the autonomous detection of more than mild DR or DME in people with diabetes but no history of DR in primary care settings.",
+      "abstract": "In this clinical study, the IDx-DR System was able to achieve sufficient performance when compared to the highest quality reference standard as determined by the FPRC, met predetermined sensitivity and specificity standards for the autonomous detection of more than mild DR or DME in people with diabetes but no history of DR in primary care settings.",
+      "alternateName": "FDA De Novo Summary DEN180001, Summary of Clinical Information (accessdata.fda.gov PDF, read live 2026-12-13)"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 8,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 2; D2 Human authorship & accountability: 1; D3 Disclosure & labeling: 2; D4 Synthetic-identity / fabrication prohibition: 0; D5 Human validation in loop: 1; D6 Evidential-trust emphasis: 2. Posture: Enabling. Verification-boundary fit: partially. Trust-logic: Evidential."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-14",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

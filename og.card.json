@@ -1,9 +1,9 @@
 {
   "_comment": "What og.png currently SAYS. Written by ca_index.ogcard on every render; read by ca_index.sitelint to catch a card whose numbers the corpus has moved past. Do not hand-edit \u2014 regenerate: python3 ~/.local/lib/ca_index/ogcard.py --site .",
-  "n": 109,
+  "n": 110,
   "mean_ca": 8.9,
-  "version": "2026-12-14",
+  "version": "2026-12-15",
   "width": 1200,
   "height": 630,
-  "sha256": "872b6a41e4c3ba0c87ca95d75047cd4281254fa1b8e5fa0cb161c588de6bc553"
+  "sha256": "6cdc1b05050ffce9492c609647df8a182a28e3214eb32a08cffed32f885ca62d"
 }

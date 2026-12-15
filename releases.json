@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1576,6 +1576,23 @@
         "recognition": 3,
         "segment_gap": 1,
         "theory": 2,
+        "timeliness": 2
+      }
+    },
+    {
+      "ts": "2026-12-15T12:30:00Z",
+      "date": "2026-12-15",
+      "id": "uk-ministry-of-defence-—-jsp-9",
+      "name": "UK Ministry of Defence — JSP 936: Dependable AI in Defence (Part 1: Directive)",
+      "category": "add",
+      "rationale": "UK Ministry of Defence — JSP 936: Dependable AI in Defence (Part 1: Directive) is the strongest coded-but-unreleased record in the queue (advisory 8/10: recognition 1 · segment gap 2 · theory 3 · timeliness 2). CA 9/12 with a Balanced posture; it opens the defense segment — no released institution covers it yet; its policy only partially fits the verification-boundary pattern — a boundary case worth having on the record. In the policy's own words: \"Ultimately, our policy is grounded in the importance of meaningful human control (and therefore human responsibility and accountability) exercised through context-appropriate human…\". Coded 2 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 8/10 (bar 6)",
+      "score": {
+        "total": 8,
+        "recognition": 1,
+        "segment_gap": 2,
+        "theory": 3,
         "timeliness": 2
       }
     }

@@ -6,8 +6,8 @@
   "dataset": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-14",
-    "n": 109,
+    "version": "2026-12-15",
+    "n": 110,
     "mean_ca": 8.9,
     "ca_range": [
       3,
@@ -20,7 +20,7 @@
     "index_url": "https://calibrated-authority.chrishuberreitz.com/index.json",
     "schema_url": "https://calibrated-authority.chrishuberreitz.com/schema.json",
     "methodology_url": "https://calibrated-authority.chrishuberreitz.com/methodology",
-    "generated_at": "2026-12-14T12:30:00Z"
+    "generated_at": "2026-12-15T12:30:00Z"
   },
   "institutions": [
     {
@@ -1003,6 +1003,15 @@
       "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
       "page": "/institutions/fda-(cdrh)-—-de-novo-den180001",
       "atom": "/institutions/fda-(cdrh)-—-de-novo-den180001.json"
+    },
+    {
+      "id": "uk-ministry-of-defence-—-jsp-9",
+      "name": "UK Ministry of Defence — JSP 936: Dependable AI in Defence (Part 1: Directive)",
+      "segment": "defense",
+      "ca": 9,
+      "url": "https://assets.publishing.service.gov.uk/media/6735fc89f6920bfb5abc7b62/JSP936_Part1.pdf",
+      "page": "/institutions/uk-ministry-of-defence-—-jsp-9",
+      "atom": "/institutions/uk-ministry-of-defence-—-jsp-9.json"
     }
   ]
 }

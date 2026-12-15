@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "The Calibrated Authority Index",
   "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-  "version": "2026-12-14",
+  "version": "2026-12-15",
   "creator": {
     "@type": "Person",
     "name": "Chris Huber Reitz",
@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-12-14T12:30:00Z",
+  "dateModified": "2026-12-15T12:30:00Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -89,10 +89,10 @@
   "metadata": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-14",
+    "version": "2026-12-15",
     "baseline_date": "2026-06-22",
     "engine_version": "1.0.0",
-    "n": 109,
+    "n": 110,
     "mean_ca": 8.9,
     "ca_range": [
       3,
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-12-14T12:30:00Z"
+    "generated_at": "2026-12-15T12:30:00Z"
   },
   "institutions": [
     {
@@ -3263,6 +3263,35 @@
         "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
         "verify_status": "primary-live-2026-12-13",
         "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: partially holds. FDA permits autonomous diagnosis with no clinician read of the images — per-case proof stays scarce. But the permission is bought with population-level proof made cheap ahead of time: prespecified sensitivity/specificity thresholds (85.0% / 82.5%) against a reading-center reference standard, a precision study, and special controls requiring 'confidence intervals for each performance metric' (D6=2) and 'full characterization of technical parameters of the software, including algorithm(s)' (D1=2). Scope is fenced to one disease; labeling must warn 'the device provides a screening diagnosis only' (D3=2). Human role is downstream: 'Physicians should review IDx-DR results and advise patients of recommended referrals' (D2=1, D5=1). No fabrication/identity provisions (D4=0). Reading: the line tracks verification economics at the population level, not the case level."
+      }
+    },
+    {
+      "id": "uk-ministry-of-defence-—-jsp-9",
+      "name": "UK Ministry of Defence — JSP 936: Dependable AI in Defence (Part 1: Directive)",
+      "segment": "defense",
+      "url": "https://assets.publishing.service.gov.uk/media/6735fc89f6920bfb5abc7b62/JSP936_Part1.pdf",
+      "scores": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 1,
+        "D4": 0,
+        "D5": 2,
+        "D6": 2
+      },
+      "ca": 9,
+      "posture": "Balanced",
+      "c2_fit": "partially",
+      "c3": "Evidential",
+      "twilight": true,
+      "coded_date": "2026-12-13",
+      "last_changed": null,
+      "revision": 0,
+      "quote": "Ultimately, our policy is grounded in the importance of meaningful human control (and therefore human responsibility and accountability) exercised through context-appropriate human involvement.",
+      "quote_label": "JSP 936 Part 1, Foreword (gov.uk assets PDF, read live 2026-12-13)",
+      "provenance": {
+        "url": "https://assets.publishing.service.gov.uk/media/6735fc89f6920bfb5abc7b62/JSP936_Part1.pdf",
+        "verify_status": "primary-live-2026-12-13",
+        "note": "SEGMENT GAP (defense, first record). D1=2: 'The AI architecture must be traceable to requirements' and 'Data provenance must be assured and recorded'. D2=2: 'Human responsibility for AI-enabled systems must be clearly established, ensuring accountability for their outcomes'. D3=1: no labeling duty, but the JSP discloses its own AI use ('An AI/Human partnership was used to support the production of the cover page and this foreword'). D4=0: no fabrication/identity provisions. D5=2: 'context-appropriate human involvement throughout the AI-lifecycle'. D6=2: 'AI-enabled systems must be demonstrably reliable, robust and secure'; V&V 'must include demonstration across the ODD including boundary conditions'. c2 partially: verification scales with the operating domain, but the human-control floor is universal rather than priced by cost of checking. Twilight: 'our understanding of related risks, safeguards and assurance standards continues to evolve ... this JSP represents the aiming point'."
       }
     }
   ]

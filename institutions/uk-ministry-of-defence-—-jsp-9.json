@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-15",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "uk-ministry-of-defence-—-jsp-9",
+  "name": "UK Ministry of Defence — JSP 936: Dependable AI in Defence (Part 1: Directive)",
+  "segment": "defense",
+  "url": "https://assets.publishing.service.gov.uk/media/6735fc89f6920bfb5abc7b62/JSP936_Part1.pdf",
+  "scores": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 1,
+    "D4": 0,
+    "D5": 2,
+    "D6": 2
+  },
+  "ca": 9,
+  "posture": "Balanced",
+  "c2_fit": "partially",
+  "c3": "Evidential",
+  "twilight": true,
+  "coded_date": "2026-12-13",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "Ultimately, our policy is grounded in the importance of meaningful human control (and therefore human responsibility and accountability) exercised through context-appropriate human involvement.",
+  "quote_label": "JSP 936 Part 1, Foreword (gov.uk assets PDF, read live 2026-12-13)",
+  "provenance": {
+    "url": "https://assets.publishing.service.gov.uk/media/6735fc89f6920bfb5abc7b62/JSP936_Part1.pdf",
+    "verify_status": "primary-live-2026-12-13",
+    "note": "SEGMENT GAP (defense, first record). D1=2: 'The AI architecture must be traceable to requirements' and 'Data provenance must be assured and recorded'. D2=2: 'Human responsibility for AI-enabled systems must be clearly established, ensuring accountability for their outcomes'. D3=1: no labeling duty, but the JSP discloses its own AI use ('An AI/Human partnership was used to support the production of the cover page and this foreword'). D4=0: no fabrication/identity provisions. D5=2: 'context-appropriate human involvement throughout the AI-lifecycle'. D6=2: 'AI-enabled systems must be demonstrably reliable, robust and secure'; V&V 'must include demonstration across the ODD including boundary conditions'. c2 partially: verification scales with the operating domain, but the human-control floor is universal rather than priced by cost of checking. Twilight: 'our understanding of related risks, safeguards and assurance standards continues to evolve ... this JSP represents the aiming point'."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/uk-ministry-of-defence-—-jsp-9",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/uk-ministry-of-defence-—-jsp-9",
+    "name": "Calibrated Authority rating — UK Ministry of Defence — JSP 936: Dependable AI in Defence (Part 1: Directive)",
+    "datePublished": "2026-12-13",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "UK Ministry of Defence — JSP 936: Dependable AI in Defence (Part 1: Directive) — public generative-AI policy",
+      "url": "https://assets.publishing.service.gov.uk/media/6735fc89f6920bfb5abc7b62/JSP936_Part1.pdf",
+      "text": "Ultimately, our policy is grounded in the importance of meaningful human control (and therefore human responsibility and accountability) exercised through context-appropriate human involvement.",
+      "abstract": "Ultimately, our policy is grounded in the importance of meaningful human control (and therefore human responsibility and accountability) exercised through context-appropriate human involvement.",
+      "alternateName": "JSP 936 Part 1, Foreword (gov.uk assets PDF, read live 2026-12-13)"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 9,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 2; D2 Human authorship & accountability: 2; D3 Disclosure & labeling: 1; D4 Synthetic-identity / fabrication prohibition: 0; D5 Human validation in loop: 2; D6 Evidential-trust emphasis: 2. Posture: Balanced. Verification-boundary fit: partially. Trust-logic: Evidential."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-15",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

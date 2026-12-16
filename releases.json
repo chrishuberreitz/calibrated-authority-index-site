@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1592,6 +1592,23 @@
         "total": 8,
         "recognition": 1,
         "segment_gap": 2,
+        "theory": 3,
+        "timeliness": 2
+      }
+    },
+    {
+      "ts": "2026-12-16T12:30:00Z",
+      "date": "2026-12-16",
+      "id": "spain-(cortes-generales)-—-ley",
+      "name": "Spain (Cortes Generales) — Ley 40/2015 Art. 41: actuación administrativa automatizada",
+      "category": "add",
+      "rationale": "Spain (Cortes Generales) — Ley 40/2015 Art. 41: actuación administrativa automatizada is the strongest coded-but-unreleased record in the queue (advisory 7/10: recognition 1 · segment gap 1 · theory 3 · timeliness 2). CA 6/12 with a Enabling posture; it thickens the thin gov-administration segment (only 2 released so far); its policy contradicts the verification-boundary pattern — deviations are the records that test the claim. In the policy's own words: \"En caso de actuación administrativa automatizada deberá establecerse previamente el órgano u órganos competentes, según los casos, para la definición de las especificaciones, progr…\". Coded 3 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 7/10 (bar 6)",
+      "score": {
+        "total": 7,
+        "recognition": 1,
+        "segment_gap": 1,
         "theory": 3,
         "timeliness": 2
       }

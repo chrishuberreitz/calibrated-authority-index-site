@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-16",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "spain-(cortes-generales)-—-ley",
+  "name": "Spain (Cortes Generales) — Ley 40/2015 Art. 41: actuación administrativa automatizada",
+  "segment": "gov-administration",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+  "scores": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 0,
+    "D4": 0,
+    "D5": 1,
+    "D6": 1
+  },
+  "ca": 6,
+  "posture": "Enabling",
+  "c2_fit": "contradicts",
+  "c3": "Relational",
+  "twilight": false,
+  "coded_date": "2026-12-13",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "En caso de actuación administrativa automatizada deberá establecerse previamente el órgano u órganos competentes, según los casos, para la definición de las especificaciones, programación, mantenimiento, supervisión y control de calidad y, en su caso, auditoría del sistema de información y de su código fuente.",
+  "quote_label": "Ley 40/2015, art. 41.2 (BOE consolidated text, read live 2026-12-13). Agent gloss: 'For automated administrative action, the competent body or bodies must be established in advance for specification, programming, maintenance, supervision and quality control and, where applicable, audit of the information system and its source code.'",
+  "provenance": {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+    "verify_status": "primary-live-2026-12-13",
+    "note": "DISCONFIRMATION PROBE (machine-permitted-where-proof-is-scarce). Probe result: does not hold on the permit line, but differs from Sweden §28 on accountability. Art. 41.1 permits any act 'en la que no haya intervenido de forma directa un empleado público' with no line drawn by verifiability and no stated rationale (c2 contradicts). Art. 41.2 names in advance the body answerable for specification, quality control and source-code audit (D1=2) and 'el órgano que debe ser considerado responsable a efectos de impugnación' (D2=2 — accountability assigned to an institution, hence c3 Relational). No disclosure duty to the citizen that an act was automated (D3=0); no fabrication provision (D4=0). Human review is ex post via appeal (D5=1); quality control and audit are named but not tied to evidence standards (D6=1). Art. 42 adds electronic seal / verification code for document integrity. Compare Sweden §28 (CA 3) and Germany AO §155(4)."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/spain-(cortes-generales)-—-ley",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/spain-(cortes-generales)-—-ley",
+    "name": "Calibrated Authority rating — Spain (Cortes Generales) — Ley 40/2015 Art. 41: actuación administrativa automatizada",
+    "datePublished": "2026-12-13",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "Spain (Cortes Generales) — Ley 40/2015 Art. 41: actuación administrativa automatizada — public generative-AI policy",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "text": "En caso de actuación administrativa automatizada deberá establecerse previamente el órgano u órganos competentes, según los casos, para la definición de las especificaciones, programación, mantenimiento, supervisión y control de calidad y, en su caso, auditoría del sistema de información y de su código fuente.",
+      "abstract": "En caso de actuación administrativa automatizada deberá establecerse previamente el órgano u órganos competentes, según los casos, para la definición de las especificaciones, programación, mantenimiento, supervisión y control de calidad y, en su caso, auditoría del sistema de información y de su código fuente.",
+      "alternateName": "Ley 40/2015, art. 41.2 (BOE consolidated text, read live 2026-12-13). Agent gloss: 'For automated administrative action, the competent body or bodies must be established in advance for specification, programming, maintenance, supervision and quality control and, where applicable, audit of the information system and its source code.'"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 6,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 2; D2 Human authorship & accountability: 2; D3 Disclosure & labeling: 0; D4 Synthetic-identity / fabrication prohibition: 0; D5 Human validation in loop: 1; D6 Evidential-trust emphasis: 1. Posture: Enabling. Verification-boundary fit: contradicts. Trust-logic: Relational."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-16",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

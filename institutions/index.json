@@ -6,8 +6,8 @@
   "dataset": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-15",
-    "n": 110,
+    "version": "2026-12-16",
+    "n": 111,
     "mean_ca": 8.9,
     "ca_range": [
       3,
@@ -20,7 +20,7 @@
     "index_url": "https://calibrated-authority.chrishuberreitz.com/index.json",
     "schema_url": "https://calibrated-authority.chrishuberreitz.com/schema.json",
     "methodology_url": "https://calibrated-authority.chrishuberreitz.com/methodology",
-    "generated_at": "2026-12-15T12:30:00Z"
+    "generated_at": "2026-12-16T12:30:00Z"
   },
   "institutions": [
     {
@@ -1003,6 +1003,15 @@
       "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf",
       "page": "/institutions/fda-(cdrh)-—-de-novo-den180001",
       "atom": "/institutions/fda-(cdrh)-—-de-novo-den180001.json"
+    },
+    {
+      "id": "spain-(cortes-generales)-—-ley",
+      "name": "Spain (Cortes Generales) — Ley 40/2015 Art. 41: actuación administrativa automatizada",
+      "segment": "gov-administration",
+      "ca": 6,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "page": "/institutions/spain-(cortes-generales)-—-ley",
+      "atom": "/institutions/spain-(cortes-generales)-—-ley.json"
     },
     {
       "id": "uk-ministry-of-defence-—-jsp-9",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1612,6 +1612,17 @@
         "theory": 3,
         "timeliness": 2
       }
+    },
+    {
+      "ts": "2026-12-17T12:30:00Z",
+      "date": "2026-12-17",
+      "id": "uc-berkeley",
+      "name": "University of California, Berkeley",
+      "category": "move",
+      "rationale": "University of California, Berkeley changed its policy and the change is re-coded: OTHER (NO-SUBSTANTIVE-CHANGE), CA 7 -> 7, revision 3, observed 2026-12-13. Agentic-AI automation account guidance reworded (service accounts where supported; ISO contact before Google Workspace automations). Scores unmoved; coded quote verbatim. A live institution's policy moving is the strongest beat the Index logs — the longitudinal record is the point.",
+      "auto": true,
+      "selection": "ready MOVE (re-code observed 2026-12-13)",
+      "move_event_ts": "2026-12-13T21:21:40Z"
     }
   ]
 }

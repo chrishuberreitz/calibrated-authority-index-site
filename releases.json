@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1623,6 +1623,17 @@
       "auto": true,
       "selection": "ready MOVE (re-code observed 2026-12-13)",
       "move_event_ts": "2026-12-13T21:21:40Z"
+    },
+    {
+      "ts": "2026-12-18T12:30:00Z",
+      "date": "2026-12-18",
+      "id": "english-wikipedia-—-writing-ar",
+      "name": "English Wikipedia — Writing articles with large language models (policy)",
+      "category": "move",
+      "rationale": "English Wikipedia — Writing articles with large language models (policy) changed its policy and the change is re-coded: FORMALIZE (SUBSTANTIVE), CA 7 -> 7, revision 4, observed 2026-12-06. Wikipedia:Writing articles with large language models (policy). A live institution's policy moving is the strongest beat the Index logs — the longitudinal record is the point.",
+      "auto": true,
+      "selection": "ready MOVE (re-code observed 2026-12-06)",
+      "move_event_ts": "2026-12-06T21:22:27Z"
     }
   ]
 }

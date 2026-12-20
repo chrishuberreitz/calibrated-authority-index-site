@@ -20,7 +20,7 @@
     "index_url": "https://calibrated-authority.chrishuberreitz.com/index.json",
     "schema_url": "https://calibrated-authority.chrishuberreitz.com/schema.json",
     "methodology_url": "https://calibrated-authority.chrishuberreitz.com/methodology",
-    "generated_at": "2026-12-18T12:30:00Z"
+    "generated_at": "2026-12-20T21:27:23Z"
   },
   "institutions": [
     {
@@ -487,7 +487,7 @@
       "name": "USPTO — Revised Inventorship Guidance for AI-Assisted Inventions (Nov 2025; rescinds Feb 2024 guidance)",
       "segment": "regulator",
       "ca": 8,
-      "url": "https://www.federalregister.gov/documents/2025/11/28/2025-21457/revised-inventorship-guidance-for-ai-assisted-inventions",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-28/html/2025-21457.htm",
       "page": "/institutions/uspto",
       "atom": "/institutions/uspto.json"
     },

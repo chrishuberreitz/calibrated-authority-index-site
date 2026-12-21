@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-21",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "italy-(parlamento)-—-legge-23-",
+  "name": "Italy (Parlamento) — Legge 23 settembre 2025 n. 132: Disposizioni e deleghe al Governo in materia di intelligenza artificiale (GU n.223)",
+  "segment": "gov-legislature",
+  "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf",
+  "scores": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 2,
+    "D6": 1
+  },
+  "ca": 11,
+  "posture": "Balanced",
+  "c2_fit": "partially",
+  "c3": "Both-split",
+  "twilight": true,
+  "coded_date": "2026-12-20",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "L’utilizzo di sistemi di intelligenza artificiale nelle professioni intellettuali è finalizzato al solo esercizio delle attività strumentali e di supporto all’attività professionale e con prevalenza del lavoro intellettuale oggetto della prestazione d’opera.",
+  "quote_label": "Legge 23 settembre 2025, n. 132, art. 13, comma 1 (Gazzetta Ufficiale n. 223 del 25-9-2025, official PDF read live 2026-12-20). Agent gloss: 'The use of AI systems in the intellectual professions is aimed solely at instrumental and support activities, with the intellectual work that is the object of the service prevailing.'",
+  "provenance": {
+    "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf",
+    "verify_status": "primary-live-2026-12-20",
+    "note": "SEGMENT GAP (gov-legislature; non-Anglophone national AI statute). D1=2: art. 14(1) public administrations use AI 'assicurando agli interessati la conoscibilità del suo funzionamento e la tracciabilità del suo utilizzo'. D2=2: art. 14(2) 'della persona che resta l’unica responsabile dei provvedimenti e dei procedimenti in cui sia stata utilizzata l’intelligenza artificiale'. D3=2: art. 13(2) information on the AI systems used by the professional is communicated to the client 'con linguaggio chiaro, semplice ed esaustivo'; art. 7(3) 'L’interessato ha diritto di essere informato sull’impiego di tecnologie di intelligenza artificiale'; art. 11(2) employer must inform the worker. D4=2: art. 26 adds Penal Code art. 612-quater, punishing diffusion of 'immagini, video o voci falsificati o alterati mediante l’impiego di sistemi di intelligenza artificiale e idonei a indurre in inganno sulla loro genuinità' with one to five years. D5=2: art. 15(1) 'è sempre riservata al magistrato ogni decisione sull’interpretazione e sull’applicazione della legge, sulla valutazione dei fatti e delle prove e sull’adozione dei provvedimenti'; art. 7(5) health AI is 'un supporto ... lasciando impregiudicata la decisione, che è sempre rimessa agli esercenti la professione medica'. D6=1: art. 7(6) health systems and data 'devono essere affidabili, periodicamente verificati e aggiornati' — verification duty stated for health only. c2 partially: the statute reserves judgment by STATUS of the actor (professional, physician, magistrate, official) with one formula, 'strumentale e di supporto', across domains; it does not price the line by how costly the output is to check. The reserved zones (diagnosis, weighing evidence, legal interpretation) are scarce-proof work, so the line lands where the pattern predicts, but the stated reason in art. 13(2) is relational: 'Per assicurare il rapporto fiduciario tra professionista e cliente'. c3 Both-split: fiduciary rationale (art. 13) beside traceability/verification duties (arts. 7, 14). Twilight: the law is largely delegations ('Il Governo è delegato ad adottare, entro dodici mesi...') and interim rules 'Fino alla compiuta attuazione del regolamento (UE) 2024/1689'. Coding caveat: the GU PDF is two-column; art. 3 (general principles) was not quoted because column interleaving made a clean verbatim extract unreliable."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/italy-(parlamento)-—-legge-23-",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/italy-(parlamento)-—-legge-23-",
+    "name": "Calibrated Authority rating — Italy (Parlamento) — Legge 23 settembre 2025 n. 132: Disposizioni e deleghe al Governo in materia di intelligenza artificiale (GU n.223)",
+    "datePublished": "2026-12-20",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "Italy (Parlamento) — Legge 23 settembre 2025 n. 132: Disposizioni e deleghe al Governo in materia di intelligenza artificiale (GU n.223) — public generative-AI policy",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf",
+      "text": "L’utilizzo di sistemi di intelligenza artificiale nelle professioni intellettuali è finalizzato al solo esercizio delle attività strumentali e di supporto all’attività professionale e con prevalenza del lavoro intellettuale oggetto della prestazione d’opera.",
+      "abstract": "L’utilizzo di sistemi di intelligenza artificiale nelle professioni intellettuali è finalizzato al solo esercizio delle attività strumentali e di supporto all’attività professionale e con prevalenza del lavoro intellettuale oggetto della prestazione d’opera.",
+      "alternateName": "Legge 23 settembre 2025, n. 132, art. 13, comma 1 (Gazzetta Ufficiale n. 223 del 25-9-2025, official PDF read live 2026-12-20). Agent gloss: 'The use of AI systems in the intellectual professions is aimed solely at instrumental and support activities, with the intellectual work that is the object of the service prevailing.'"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 11,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 2; D2 Human authorship & accountability: 2; D3 Disclosure & labeling: 2; D4 Synthetic-identity / fabrication prohibition: 2; D5 Human validation in loop: 2; D6 Evidential-trust emphasis: 1. Posture: Balanced. Verification-boundary fit: partially. Trust-logic: Both-split."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-21",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

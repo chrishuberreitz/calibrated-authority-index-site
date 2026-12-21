@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "The Calibrated Authority Index",
   "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-  "version": "2026-12-18",
+  "version": "2026-12-21",
   "creator": {
     "@type": "Person",
     "name": "Chris Huber Reitz",
@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-12-20T21:27:23Z",
+  "dateModified": "2026-12-21T12:30:00Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -89,10 +89,10 @@
   "metadata": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-18",
+    "version": "2026-12-21",
     "baseline_date": "2026-06-22",
     "engine_version": "1.0.0",
-    "n": 111,
+    "n": 112,
     "mean_ca": 8.9,
     "ca_range": [
       3,
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-12-20T21:27:23Z"
+    "generated_at": "2026-12-21T12:30:00Z"
   },
   "institutions": [
     {
@@ -3321,6 +3321,35 @@
         "url": "https://assets.publishing.service.gov.uk/media/6735fc89f6920bfb5abc7b62/JSP936_Part1.pdf",
         "verify_status": "primary-live-2026-12-13",
         "note": "SEGMENT GAP (defense, first record). D1=2: 'The AI architecture must be traceable to requirements' and 'Data provenance must be assured and recorded'. D2=2: 'Human responsibility for AI-enabled systems must be clearly established, ensuring accountability for their outcomes'. D3=1: no labeling duty, but the JSP discloses its own AI use ('An AI/Human partnership was used to support the production of the cover page and this foreword'). D4=0: no fabrication/identity provisions. D5=2: 'context-appropriate human involvement throughout the AI-lifecycle'. D6=2: 'AI-enabled systems must be demonstrably reliable, robust and secure'; V&V 'must include demonstration across the ODD including boundary conditions'. c2 partially: verification scales with the operating domain, but the human-control floor is universal rather than priced by cost of checking. Twilight: 'our understanding of related risks, safeguards and assurance standards continues to evolve ... this JSP represents the aiming point'."
+      }
+    },
+    {
+      "id": "italy-(parlamento)-—-legge-23-",
+      "name": "Italy (Parlamento) — Legge 23 settembre 2025 n. 132: Disposizioni e deleghe al Governo in materia di intelligenza artificiale (GU n.223)",
+      "segment": "gov-legislature",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf",
+      "scores": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 2,
+        "D4": 2,
+        "D5": 2,
+        "D6": 1
+      },
+      "ca": 11,
+      "posture": "Balanced",
+      "c2_fit": "partially",
+      "c3": "Both-split",
+      "twilight": true,
+      "coded_date": "2026-12-20",
+      "last_changed": null,
+      "revision": 0,
+      "quote": "L’utilizzo di sistemi di intelligenza artificiale nelle professioni intellettuali è finalizzato al solo esercizio delle attività strumentali e di supporto all’attività professionale e con prevalenza del lavoro intellettuale oggetto della prestazione d’opera.",
+      "quote_label": "Legge 23 settembre 2025, n. 132, art. 13, comma 1 (Gazzetta Ufficiale n. 223 del 25-9-2025, official PDF read live 2026-12-20). Agent gloss: 'The use of AI systems in the intellectual professions is aimed solely at instrumental and support activities, with the intellectual work that is the object of the service prevailing.'",
+      "provenance": {
+        "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf",
+        "verify_status": "primary-live-2026-12-20",
+        "note": "SEGMENT GAP (gov-legislature; non-Anglophone national AI statute). D1=2: art. 14(1) public administrations use AI 'assicurando agli interessati la conoscibilità del suo funzionamento e la tracciabilità del suo utilizzo'. D2=2: art. 14(2) 'della persona che resta l’unica responsabile dei provvedimenti e dei procedimenti in cui sia stata utilizzata l’intelligenza artificiale'. D3=2: art. 13(2) information on the AI systems used by the professional is communicated to the client 'con linguaggio chiaro, semplice ed esaustivo'; art. 7(3) 'L’interessato ha diritto di essere informato sull’impiego di tecnologie di intelligenza artificiale'; art. 11(2) employer must inform the worker. D4=2: art. 26 adds Penal Code art. 612-quater, punishing diffusion of 'immagini, video o voci falsificati o alterati mediante l’impiego di sistemi di intelligenza artificiale e idonei a indurre in inganno sulla loro genuinità' with one to five years. D5=2: art. 15(1) 'è sempre riservata al magistrato ogni decisione sull’interpretazione e sull’applicazione della legge, sulla valutazione dei fatti e delle prove e sull’adozione dei provvedimenti'; art. 7(5) health AI is 'un supporto ... lasciando impregiudicata la decisione, che è sempre rimessa agli esercenti la professione medica'. D6=1: art. 7(6) health systems and data 'devono essere affidabili, periodicamente verificati e aggiornati' — verification duty stated for health only. c2 partially: the statute reserves judgment by STATUS of the actor (professional, physician, magistrate, official) with one formula, 'strumentale e di supporto', across domains; it does not price the line by how costly the output is to check. The reserved zones (diagnosis, weighing evidence, legal interpretation) are scarce-proof work, so the line lands where the pattern predicts, but the stated reason in art. 13(2) is relational: 'Per assicurare il rapporto fiduciario tra professionista e cliente'. c3 Both-split: fiduciary rationale (art. 13) beside traceability/verification duties (arts. 7, 14). Twilight: the law is largely delegations ('Il Governo è delegato ad adottare, entro dodici mesi...') and interim rules 'Fino alla compiuta attuazione del regolamento (UE) 2024/1689'. Coding caveat: the GU PDF is two-column; art. 3 (general principles) was not quoted because column interleaving made a clean verbatim extract unreliable."
       }
     }
   ]

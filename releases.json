@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1634,6 +1634,23 @@
       "auto": true,
       "selection": "ready MOVE (re-code observed 2026-12-06)",
       "move_event_ts": "2026-12-06T21:22:27Z"
+    },
+    {
+      "ts": "2026-12-21T12:30:00Z",
+      "date": "2026-12-21",
+      "id": "italy-(parlamento)-—-legge-23-",
+      "name": "Italy (Parlamento) — Legge 23 settembre 2025 n. 132: Disposizioni e deleghe al Governo in materia di intelligenza artificiale (GU n.223)",
+      "category": "add",
+      "rationale": "Italy (Parlamento) — Legge 23 settembre 2025 n. 132: Disposizioni e deleghe al Governo in materia di intelligenza artificiale (GU n.223) is the strongest coded-but-unreleased record in the queue (advisory 8/10: recognition 1 · segment gap 2 · theory 3 · timeliness 2). CA 11/12 with a Balanced posture; it opens the gov-legislature segment — no released institution covers it yet; its policy only partially fits the verification-boundary pattern — a boundary case worth having on the record. In the policy's own words: \"L’utilizzo di sistemi di intelligenza artificiale nelle professioni intellettuali è finalizzato al solo esercizio delle attività strumentali e di supporto all’attività professional…\". Coded 1 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 8/10 (bar 6)",
+      "score": {
+        "total": 8,
+        "recognition": 1,
+        "segment_gap": 2,
+        "theory": 3,
+        "timeliness": 2
+      }
     }
   ]
 }

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
+  "dataset": "The Calibrated Authority Index",
+  "version": "2026-12-22",
+  "creator": "Chris Huber Reitz",
+  "license": "CC-BY-4.0",
+  "id": "texas-legislature-—-sb-815-(89",
+  "name": "Texas Legislature — SB 815 (89R), Insurance Code §4201.156: no automated decision system for utilization-review adverse determinations",
+  "segment": "healthcare-payer",
+  "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+  "scores": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 1,
+    "D4": 0,
+    "D5": 2,
+    "D6": 1
+  },
+  "ca": 7,
+  "posture": "Prohibitive",
+  "c2_fit": "partially",
+  "c3": "Evidential",
+  "twilight": false,
+  "coded_date": "2026-12-20",
+  "last_changed": null,
+  "revision": 0,
+  "quote": "A utilization review agent may not use an automated decision system to make, wholly or partly, an adverse determination.",
+  "quote_label": "Texas S.B. No. 815 (89R, enrolled), SECTION 2, adding Insurance Code Sec. 4201.156(a) (capitol.texas.gov, read live 2026-12-20; effective September 1, 2025, applying to plans delivered, issued or renewed on or after January 1, 2026)",
+  "provenance": {
+    "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+    "verify_status": "primary-live-2026-12-20",
+    "note": "SEGMENT GAP (healthcare-payer, second record). D1=2: Sec. 4201.156(b) 'The commissioner may audit and inspect at any time a utilization review agent's use of an automated decision system for utilization review'; amended Sec. 4201.303(a)(3) notice must include 'a description of and the source of the screening criteria and review procedures used as guidelines in making the adverse determination'. D2=1: the denial is taken from the machine, but this bill names no accountable human (that sits elsewhere in Ch. 4201, not read this run). D3=1: reasons and criteria must be disclosed; no duty to disclose that an automated system was used. D4=0: no fabrication/identity provisions. D5=2: an automated system may not make an adverse determination even 'partly'. D6=1: notice must give 'the clinical basis for the adverse determination'. c2 partially: the line is drawn by DIRECTION of outcome, not by cost of checking. A medical-necessity approval and a denial are the same judgment with the same proof cost, yet only the denial is reserved; and Sec. 4201.156(c) leaves the machine free for 'administrative support or fraud-detection functions', and fraud is itself hard to prove per case. The reservation tracks who bears the error, more than how checkable the call is. The statute states no rationale. Posture Prohibitive within its scope (a flat ban, 'wholly or partly'), with the (c) carve-out."
+  },
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "@id": "https://calibrated-authority.chrishuberreitz.com/institutions/texas-legislature-—-sb-815-(89",
+    "url": "https://calibrated-authority.chrishuberreitz.com/institutions/texas-legislature-—-sb-815-(89",
+    "name": "Calibrated Authority rating — Texas Legislature — SB 815 (89R), Insurance Code §4201.156: no automated decision system for utilization-review adverse determinations",
+    "datePublished": "2026-12-20",
+    "itemReviewed": {
+      "@type": "CreativeWork",
+      "name": "Texas Legislature — SB 815 (89R), Insurance Code §4201.156: no automated decision system for utilization-review adverse determinations — public generative-AI policy",
+      "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+      "text": "A utilization review agent may not use an automated decision system to make, wholly or partly, an adverse determination.",
+      "abstract": "A utilization review agent may not use an automated decision system to make, wholly or partly, an adverse determination.",
+      "alternateName": "Texas S.B. No. 815 (89R, enrolled), SECTION 2, adding Insurance Code Sec. 4201.156(a) (capitol.texas.gov, read live 2026-12-20; effective September 1, 2025, applying to plans delivered, issued or renewed on or after January 1, 2026)"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 7,
+      "bestRating": 12,
+      "worstRating": 0,
+      "ratingExplanation": "Composite Calibrated Authority score (sum of six 0-2 dimensions). Breakdown — D1 Traceability & inspectability: 2; D2 Human authorship & accountability: 1; D3 Disclosure & labeling: 1; D4 Synthetic-identity / fabrication prohibition: 0; D5 Human validation in loop: 2; D6 Evidential-trust emphasis: 1. Posture: Prohibitive. Verification-boundary fit: partially. Trust-logic: Evidential."
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com",
+      "sameAs": [
+        "https://chrishuberreitz.com",
+        "https://chrishuberreitz.com/frameworks/calibrated-authority",
+        "https://www.linkedin.com/in/chrishuberreitz"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Chris Huber Reitz",
+      "url": "https://chrishuberreitz.com"
+    },
+    "isPartOf": {
+      "@type": "Dataset",
+      "name": "The Calibrated Authority Index",
+      "url": "https://calibrated-authority.chrishuberreitz.com",
+      "version": "2026-12-22",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

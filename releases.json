@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1649,6 +1649,23 @@
         "recognition": 1,
         "segment_gap": 2,
         "theory": 3,
+        "timeliness": 2
+      }
+    },
+    {
+      "ts": "2026-12-22T12:30:00Z",
+      "date": "2026-12-22",
+      "id": "texas-legislature-—-sb-815-(89",
+      "name": "Texas Legislature — SB 815 (89R), Insurance Code §4201.156: no automated decision system for utilization-review adverse determinations",
+      "category": "add",
+      "rationale": "Texas Legislature — SB 815 (89R), Insurance Code §4201.156: no automated decision system for utilization-review adverse determinations is the strongest coded-but-unreleased record in the queue (advisory 6/10: recognition 1 · segment gap 1 · theory 2 · timeliness 2). CA 7/12 with a Prohibitive posture; it thickens the thin healthcare-payer segment (only 1 released so far); its policy only partially fits the verification-boundary pattern — a boundary case worth having on the record. In the policy's own words: \"A utilization review agent may not use an automated decision system to make, wholly or partly, an adverse determination.\". Coded 2 day(s) ago.",
+      "auto": true,
+      "selection": "best ADD 6/10 (bar 6)",
+      "score": {
+        "total": 6,
+        "recognition": 1,
+        "segment_gap": 1,
+        "theory": 2,
         "timeliness": 2
       }
     }

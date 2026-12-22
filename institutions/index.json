@@ -6,8 +6,8 @@
   "dataset": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-21",
-    "n": 112,
+    "version": "2026-12-22",
+    "n": 113,
     "mean_ca": 8.9,
     "ca_range": [
       3,
@@ -20,7 +20,7 @@
     "index_url": "https://calibrated-authority.chrishuberreitz.com/index.json",
     "schema_url": "https://calibrated-authority.chrishuberreitz.com/schema.json",
     "methodology_url": "https://calibrated-authority.chrishuberreitz.com/methodology",
-    "generated_at": "2026-12-21T12:30:00Z"
+    "generated_at": "2026-12-22T12:30:00Z"
   },
   "institutions": [
     {
@@ -1030,6 +1030,15 @@
       "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf",
       "page": "/institutions/italy-(parlamento)-—-legge-23-",
       "atom": "/institutions/italy-(parlamento)-—-legge-23-.json"
+    },
+    {
+      "id": "texas-legislature-—-sb-815-(89",
+      "name": "Texas Legislature — SB 815 (89R), Insurance Code §4201.156: no automated decision system for utilization-review adverse determinations",
+      "segment": "healthcare-payer",
+      "ca": 7,
+      "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+      "page": "/institutions/texas-legislature-—-sb-815-(89",
+      "atom": "/institutions/texas-legislature-—-sb-815-(89.json"
     }
   ]
 }

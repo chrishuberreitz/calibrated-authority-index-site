@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "The Calibrated Authority Index",
   "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-  "version": "2026-12-21",
+  "version": "2026-12-22",
   "creator": {
     "@type": "Person",
     "name": "Chris Huber Reitz",
@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-12-21T12:30:00Z",
+  "dateModified": "2026-12-22T12:30:00Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -89,10 +89,10 @@
   "metadata": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-21",
+    "version": "2026-12-22",
     "baseline_date": "2026-06-22",
     "engine_version": "1.0.0",
-    "n": 112,
+    "n": 113,
     "mean_ca": 8.9,
     "ca_range": [
       3,
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-12-21T12:30:00Z"
+    "generated_at": "2026-12-22T12:30:00Z"
   },
   "institutions": [
     {
@@ -3350,6 +3350,35 @@
         "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf",
         "verify_status": "primary-live-2026-12-20",
         "note": "SEGMENT GAP (gov-legislature; non-Anglophone national AI statute). D1=2: art. 14(1) public administrations use AI 'assicurando agli interessati la conoscibilità del suo funzionamento e la tracciabilità del suo utilizzo'. D2=2: art. 14(2) 'della persona che resta l’unica responsabile dei provvedimenti e dei procedimenti in cui sia stata utilizzata l’intelligenza artificiale'. D3=2: art. 13(2) information on the AI systems used by the professional is communicated to the client 'con linguaggio chiaro, semplice ed esaustivo'; art. 7(3) 'L’interessato ha diritto di essere informato sull’impiego di tecnologie di intelligenza artificiale'; art. 11(2) employer must inform the worker. D4=2: art. 26 adds Penal Code art. 612-quater, punishing diffusion of 'immagini, video o voci falsificati o alterati mediante l’impiego di sistemi di intelligenza artificiale e idonei a indurre in inganno sulla loro genuinità' with one to five years. D5=2: art. 15(1) 'è sempre riservata al magistrato ogni decisione sull’interpretazione e sull’applicazione della legge, sulla valutazione dei fatti e delle prove e sull’adozione dei provvedimenti'; art. 7(5) health AI is 'un supporto ... lasciando impregiudicata la decisione, che è sempre rimessa agli esercenti la professione medica'. D6=1: art. 7(6) health systems and data 'devono essere affidabili, periodicamente verificati e aggiornati' — verification duty stated for health only. c2 partially: the statute reserves judgment by STATUS of the actor (professional, physician, magistrate, official) with one formula, 'strumentale e di supporto', across domains; it does not price the line by how costly the output is to check. The reserved zones (diagnosis, weighing evidence, legal interpretation) are scarce-proof work, so the line lands where the pattern predicts, but the stated reason in art. 13(2) is relational: 'Per assicurare il rapporto fiduciario tra professionista e cliente'. c3 Both-split: fiduciary rationale (art. 13) beside traceability/verification duties (arts. 7, 14). Twilight: the law is largely delegations ('Il Governo è delegato ad adottare, entro dodici mesi...') and interim rules 'Fino alla compiuta attuazione del regolamento (UE) 2024/1689'. Coding caveat: the GU PDF is two-column; art. 3 (general principles) was not quoted because column interleaving made a clean verbatim extract unreliable."
+      }
+    },
+    {
+      "id": "texas-legislature-—-sb-815-(89",
+      "name": "Texas Legislature — SB 815 (89R), Insurance Code §4201.156: no automated decision system for utilization-review adverse determinations",
+      "segment": "healthcare-payer",
+      "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+      "scores": {
+        "D1": 2,
+        "D2": 1,
+        "D3": 1,
+        "D4": 0,
+        "D5": 2,
+        "D6": 1
+      },
+      "ca": 7,
+      "posture": "Prohibitive",
+      "c2_fit": "partially",
+      "c3": "Evidential",
+      "twilight": false,
+      "coded_date": "2026-12-20",
+      "last_changed": null,
+      "revision": 0,
+      "quote": "A utilization review agent may not use an automated decision system to make, wholly or partly, an adverse determination.",
+      "quote_label": "Texas S.B. No. 815 (89R, enrolled), SECTION 2, adding Insurance Code Sec. 4201.156(a) (capitol.texas.gov, read live 2026-12-20; effective September 1, 2025, applying to plans delivered, issued or renewed on or after January 1, 2026)",
+      "provenance": {
+        "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+        "verify_status": "primary-live-2026-12-20",
+        "note": "SEGMENT GAP (healthcare-payer, second record). D1=2: Sec. 4201.156(b) 'The commissioner may audit and inspect at any time a utilization review agent's use of an automated decision system for utilization review'; amended Sec. 4201.303(a)(3) notice must include 'a description of and the source of the screening criteria and review procedures used as guidelines in making the adverse determination'. D2=1: the denial is taken from the machine, but this bill names no accountable human (that sits elsewhere in Ch. 4201, not read this run). D3=1: reasons and criteria must be disclosed; no duty to disclose that an automated system was used. D4=0: no fabrication/identity provisions. D5=2: an automated system may not make an adverse determination even 'partly'. D6=1: notice must give 'the clinical basis for the adverse determination'. c2 partially: the line is drawn by DIRECTION of outcome, not by cost of checking. A medical-necessity approval and a denial are the same judgment with the same proof cost, yet only the denial is reserved; and Sec. 4201.156(c) leaves the machine free for 'administrative support or fraud-detection functions', and fraud is itself hard to prove per case. The reservation tracks who bears the error, more than how checkable the call is. The statute states no rationale. Posture Prohibitive within its scope (a flat ban, 'wholly or partly'), with the (c) carve-out."
       }
     }
   ]

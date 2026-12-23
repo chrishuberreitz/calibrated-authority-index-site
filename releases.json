@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1668,6 +1668,17 @@
         "theory": 2,
         "timeliness": 2
       }
+    },
+    {
+      "ts": "2026-12-23T12:30:00Z",
+      "date": "2026-12-23",
+      "id": "uspto",
+      "name": "USPTO — Revised Inventorship Guidance for AI-Assisted Inventions (Nov 2025; rescinds Feb 2024 guidance)",
+      "category": "move",
+      "rationale": "USPTO — Revised Inventorship Guidance for AI-Assisted Inventions (Nov 2025; rescinds Feb 2024 guidance) changed its policy and the change is re-coded: OTHER (NO-SUBSTANTIVE-CHANGE), CA 8 -> 8, revision 5, observed 2026-12-20. Watch URL moved from federalregister.gov (now CAPTCHA-walled for headless fetch) to the govinfo.gov copy of the same Federal Register notice. Same document; not a supersession. A live institution's policy moving is the strongest beat the Index logs — the longitudinal record is the point.",
+      "auto": true,
+      "selection": "ready MOVE (re-code observed 2026-12-20)",
+      "move_event_ts": "2026-12-20T21:22:28Z"
     }
   ]
 }

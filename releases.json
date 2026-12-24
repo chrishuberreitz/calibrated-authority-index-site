@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1679,6 +1679,17 @@
       "auto": true,
       "selection": "ready MOVE (re-code observed 2026-12-20)",
       "move_event_ts": "2026-12-20T21:22:28Z"
+    },
+    {
+      "ts": "2026-12-24T12:30:00Z",
+      "date": "2026-12-24",
+      "id": "english-wikipedia-—-writing-ar",
+      "name": "English Wikipedia — Writing articles with large language models (policy)",
+      "category": "verify",
+      "rationale": "English Wikipedia — Writing articles with large language models (policy)'s policy page blocks automated readers (the scan's fetch is refused), so the coded verbatim was verified against the live page in a manual browser pass on 2026-12-20 and is promoted to primary-source-verified. Blocked sources are missing-not-at-random; verified observations keep the Index's coverage honest.",
+      "auto": true,
+      "selection": "ready VERIFY (chrome pass logged 2026-12-20)",
+      "prev_verify": "primary-live-2026-12-06"
     }
   ]
 }

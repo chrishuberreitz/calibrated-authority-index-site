@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "The Calibrated Authority Index",
   "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-  "version": "2026-12-23",
+  "version": "2026-12-24",
   "creator": {
     "@type": "Person",
     "name": "Chris Huber Reitz",
@@ -72,7 +72,7 @@
       "description": "Composite Calibrated Authority score (0-12)."
     }
   ],
-  "dateModified": "2026-12-23T12:30:00Z",
+  "dateModified": "2026-12-24T12:30:00Z",
   "distribution": [
     {
       "@type": "DataDownload",
@@ -89,7 +89,7 @@
   "metadata": {
     "title": "The Calibrated Authority Index",
     "description": "A living corpus coding how knowledge institutions construct trust in generative AI. Each institution's public AI policy is coded on six dimensions (D1-D6) into a composite Calibrated Authority (CA) score 0-12, plus posture, verification-boundary fit, trust-logic, and twilight markers. The observational, observed-in-the-wild evidence for the trust-formation-divergence thesis: trust forms by divergent mechanisms driven by verification economics.",
-    "version": "2026-12-23",
+    "version": "2026-12-24",
     "baseline_date": "2026-06-22",
     "engine_version": "1.0.0",
     "n": 113,
@@ -137,7 +137,7 @@
     "creator": "Chris Huber Reitz",
     "license": "CC-BY-4.0",
     "base_url": "https://calibrated-authority.chrishuberreitz.com",
-    "generated_at": "2026-12-23T12:30:00Z"
+    "generated_at": "2026-12-24T12:30:00Z"
   },
   "institutions": [
     {
@@ -2305,7 +2305,7 @@
       "quote_label": "Wikipedia:Writing articles with large language models — now marked 'an English Wikipedia policy' (was 'content guideline'); RfC March 2026; block RfC March–May 2026; read live 2026-12-06",
       "provenance": {
         "url": "https://en.wikipedia.org/wiki/Wikipedia:Writing_articles_with_large_language_models",
-        "verify_status": "primary-live-2026-12-06",
+        "verify_status": "primary-verified-2026-12-24",
         "note": "FORMALIZE 2026-12-06: page status raised from 'content guideline' to 'policy' ('This page documents an English Wikipedia policy. It describes a widely accepted standard that all editors should normally follow.'), headed 'Policy on AI usage on Wikipedia'; operative sentence now reads 'generate original or rewritten article content'; footnote extends coverage to 'small language models'. Scores unmoved (7). Prior notes: Exceptions: copyedits 'after human review' limited to 'spelling, punctuation, capitalisation, grammar, and other simple mistakes' and text must remain 'supported by the sources cited'; translation under WP:LLM-assisted translation. Stated rationale is itself verification economics: LLM text 'can be produced at a rate that makes review by other editors infeasible' -> partially (per-claim proof is cheap, but review capacity is the scarce resource). No disclosure requirement in this guideline (D3=0). Enforcement: 'Persistent use of large language models outside of the above exceptions is considered disruptive and will result in an editor being blocked from editing.' | Re-verified live 2026-09-27: Snapshot word-diff 09-20 vs 09-27: new revision (oldid 1375904828 -> 1376781070, last edited 26 Sept 2026) adds only a Latina interlanguage link (10 -> 11 languages). Guideline body text identical; coded quote present verbatim. | Re-verified live 2026-10-11: oldid 1378473005 (last edited 4 Oct 2026). Operative sentence now reads 'strictly prohibited' (was 'prohibited' through 09-27); 10-04 -> 10-11 diff is a hyphenation fix ('LLM generated' -> 'LLM-generated') and a moved 'Deletions' heading. Rationale quote corrected to live wording ('at a rate', not 'at such a rate')."
       }
     },

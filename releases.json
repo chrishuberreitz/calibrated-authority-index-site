@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "releases": [
     {
       "ts": "2026-07-10T06:27:06Z",
@@ -1690,6 +1690,17 @@
       "auto": true,
       "selection": "ready VERIFY (chrome pass logged 2026-12-20)",
       "prev_verify": "primary-live-2026-12-06"
+    },
+    {
+      "ts": "2026-12-25T12:30:00Z",
+      "date": "2026-12-25",
+      "id": "finra-—-regulatory-notice-24-0",
+      "name": "FINRA — Regulatory Notice 24-09: Gen AI and LLMs",
+      "category": "verify",
+      "rationale": "FINRA — Regulatory Notice 24-09: Gen AI and LLMs's policy page blocks automated readers (the scan's fetch is refused), so the coded verbatim was verified against the live page in a manual browser pass on 2026-12-20 and is promoted to primary-source-verified. Blocked sources are missing-not-at-random; verified observations keep the Index's coverage honest.",
+      "auto": true,
+      "selection": "ready VERIFY (chrome pass logged 2026-12-20)",
+      "prev_verify": "ok (live read 2026-10-11; 200 headless this run, previously 403)"
     }
   ]
 }

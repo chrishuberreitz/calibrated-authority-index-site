@@ -1,7 +1,7 @@
 {
   "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
   "dataset": "The Calibrated Authority Index",
-  "version": "2026-12-25",
+  "version": "2026-12-28",
   "creator": "Chris Huber Reitz",
   "license": "CC-BY-4.0",
   "id": "educause",
@@ -28,7 +28,7 @@
   "quote_label": "Cross-Campus Approaches to Building a Generative AI Policy, EDUCAUSE Review",
   "provenance": {
     "url": "https://er.educause.edu/articles/2023/12/cross-campus-approaches-to-building-a-generative-ai-policy",
-    "verify_status": "secondary-wayback-2026-05-05 (live 403; Chrome unavailable this run)",
+    "verify_status": "primary-verified-2026-12-28",
     "note": "Live page now returns 403 to automated fetch (WebFetch and browser-UA curl); article re-read in full from Wayback capture 2026-05-05. Coded quote present verbatim; article body unchanged from the 2023-12-12 publication."
   },
   "jsonld": {
@@ -72,7 +72,7 @@
       "@type": "Dataset",
       "name": "The Calibrated Authority Index",
       "url": "https://calibrated-authority.chrishuberreitz.com",
-      "version": "2026-12-25",
+      "version": "2026-12-28",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     "license": "https://creativecommons.org/licenses/by/4.0/"

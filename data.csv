@@ -14,7 +14,7 @@ columbia-tow,Columbia / Tow Center,journalism-research,https://journalism.columb
 ap,Associated Press,journalism,https://ds.svcs.associatedpress.com/standards-around-generative-ai,1,2,1,2,2,2,10,Balanced,fits,Evidential,False,secondary-blocked
 harvard,Harvard University — Guidelines for Using ChatGPT and other Generative AI tools at Harvard (Office of the Provost),university,https://provost.harvard.edu/guidelines-using-chatgpt-and-other-generative-ai-tools-harvard,1,2,1,1,2,1,8,Balanced,partially,Both-split,False,primary-verified-2026-09-18
 stanford,Stanford University,university,https://communitystandards.stanford.edu/generative-ai-policy-guidance,1,2,2,2,2,2,11,Balanced,fits,Both-split,True,primary-live-2026-12-06
-mit,MIT,university,https://ist.mit.edu/ai-guidance,1,2,2,1,1,1,8,Balanced,fits,Evidential,True,ok
+mit,MIT,university,https://ist.mit.edu/ai-guidance,1,2,2,1,1,1,8,Balanced,fits,Evidential,True,primary-verified-2026-12-29
 umich,University of Michigan,university,https://genai.umich.edu/resources/faculty/course-policies,1,2,1,1,2,2,9,Enabling,fits,Evidential,True,secondary-wayback-2026-10-12 (live 403 2026-10-18; Chrome unavailable)
 russell-group,Russell Group (UK) — Principles on the use of generative AI tools in education,university-consortium,https://www.russellgroup.ac.uk/policy/policy-briefings/principles-use-generative-ai-tools-education,1,1,1,1,1,2,7,Enabling,partially,Both-split,False,wayback-20260731104810
 mla-cccc,MLA-CCCC Task Force,education,https://aiandwriting.hcommons.org/working-paper-1/,2,2,2,1,2,1,10,Balanced,fits,Both-split,False,primary-live-2026-10-11 (quote in WP3 PDF; coded URL is WP1)

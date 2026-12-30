@@ -27,7 +27,7 @@
   /* palette lifted from the live Index (index.html) so the carousel hands off seamlessly */
   :root{
     --paper:#0d1117; --paper-2:#11171f; --panel:#161d27;
-    --ink:#e9e4d8; --ink-dim:#9aa5b1; --ink-faint:#5c6775;
+    --ink:#e9e4d8; --ink-dim:#9aa5b1; --ink-faint:#7b8796;
     --gold:#d8a64a; --gold-soft:#e7cd92;
     --evid:#5fb7c4; --signal:#e0533a; --signal-soft:#f0a58e;
     --line:rgba(216,166,74,.22);
@@ -58,10 +58,10 @@
 
   header{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;
     padding:18px 22px;}
-  .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:.28em;
+  .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.28em;
     text-transform:uppercase;color:var(--gold);opacity:.9;}
   .close{font-family:"IBM Plex Mono",ui-monospace,monospace;background:transparent;border:1px solid var(--line);
-    color:var(--ink-dim);border-radius:999px;padding:7px 14px;font-size:11.5px;letter-spacing:.06em;cursor:pointer;
+    color:var(--ink-dim);border-radius:999px;padding:7px 14px;white-space:nowrap;flex:0 0 auto;font-size:11.5px;letter-spacing:.06em;cursor:pointer;
     transition:.2s;}
   .close:hover{color:var(--ink);border-color:var(--gold);}
 
@@ -70,7 +70,7 @@
   .track{display:flex;transition:transform .5s cubic-bezier(.4,.1,.2,1);width:100%;height:100%;}
   .card{min-width:100%;height:100%;display:flex;flex-direction:column;align-items:center;
     justify-content:center;gap:16px;padding:4px 0 8px;}
-  .cap{width:min(760px,92vw);text-align:center;}
+  .cap{width:min(760px,100%);text-align:center;}
   .cap .quote{font-family:"Fraunces",Georgia,serif;font-weight:500;font-optical-sizing:auto;
     font-size:clamp(24px,4.4vw,42px);line-height:1.2;letter-spacing:-.005em;color:#fdf8ec;}
   .cap .quote em{font-style:italic;color:var(--gold-soft);}
@@ -84,7 +84,7 @@
   .cap .gloss .keep{color:var(--signal-soft);}
   .cap .attr{margin-top:12px;font-family:"IBM Plex Mono",ui-monospace,monospace;
     font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);}
-  .cap .src{margin-top:16px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;
+  .cap .src{margin-top:16px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;
     letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);}
   /* closing card — the name reveal + handoff CTA */
   .card.closing .cap .quote .name{color:var(--gold);font-style:italic;}
@@ -109,7 +109,7 @@
   .dot{width:8px;height:8px;border-radius:50%;background:rgba(233,228,216,.22);cursor:pointer;transition:.25s;}
   .dot.on{background:var(--gold);box-shadow:0 0 10px 1px rgba(216,166,74,.5);}
   .counter{position:fixed;left:22px;bottom:20px;z-index:3;font-family:"IBM Plex Mono",ui-monospace,monospace;
-    font-size:10.5px;letter-spacing:.18em;color:var(--ink-faint);}
+    font-size:11px;letter-spacing:.18em;color:var(--ink-faint);}
   @media (max-width:640px){ .counter{display:none;} }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
 </style>
@@ -139,8 +139,8 @@
     <!-- 2 · CONCRETE PAIR -->
     <div class="card">
       <div class="cap">
-        <div class="quote">Every one lets AI <span class="evid">fix your grammar</span>.<br>
-          Not one lets AI <span class="keep">sign the work</span>.</div>
+        <div class="quote">AI may <span class="evid">fix your grammar</span>.<br>
+          It may not <span class="keep">sign the work</span>.</div>
         <div class="gloss">The cheap-to-check work — <span class="evid">spelling, translation, formatting</span> — goes to the machine. The <span class="keep">byline, the judgment, the original reporting</span> stay with a human.</div>
       </div>
     </div>
@@ -167,7 +167,7 @@
       <div class="cap">
         <div class="quote">One institution looked hardest at proof —<br><em>and found it couldn't.</em></div>
         <div class="gloss">EDUCAUSE studied the AI-detectors and found they don't work. So it moved trust out of <b>proof</b> and into <b>process</b> — who's in the room when the rule gets written. When verification dies, trust becomes governance.</div>
-        <div class="src">EDUCAUSE · the lowest score in the corpus</div>
+        <div class="src">EDUCAUSE · among the lowest scores in the corpus</div>
       </div>
     </div>
 

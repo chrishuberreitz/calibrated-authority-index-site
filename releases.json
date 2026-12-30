@@ -1723,6 +1723,17 @@
       "auto": true,
       "selection": "ready VERIFY (chrome pass logged 2026-07-14)",
       "prev_verify": "ok"
+    },
+    {
+      "ts": "2026-12-30T12:30:00Z",
+      "date": "2026-12-30",
+      "id": "acm",
+      "name": "ACM",
+      "category": "verify",
+      "rationale": "ACM's policy page blocks automated readers (the scan's fetch is refused), so the coded verbatim was verified against the live page in a manual browser pass on 2026-07-12 and is promoted to primary-source-verified. Blocked sources are missing-not-at-random; verified observations keep the Index's coverage honest.",
+      "auto": true,
+      "selection": "ready VERIFY (chrome pass logged 2026-07-12)",
+      "prev_verify": "secondary-wayback-2026-05-31 (live 403 2026-10-18; Chrome unavailable; quote fidelity fixed 2026-10-18)"
     }
   ]
 }

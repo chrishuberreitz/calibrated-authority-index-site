@@ -1,7 +1,7 @@
 {
   "$schema": "https://calibrated-authority.chrishuberreitz.com/schema.json",
   "dataset": "The Calibrated Authority Index",
-  "version": "2026-12-29",
+  "version": "2026-12-30",
   "creator": "Chris Huber Reitz",
   "license": "CC-BY-4.0",
   "id": "acm",
@@ -28,7 +28,7 @@
   "quote_label": "ACM Policy on Authorship, Use of Artificial Intelligence",
   "provenance": {
     "url": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
-    "verify_status": "secondary-wayback-2026-05-31 (live 403 2026-10-18; Chrome unavailable; quote fidelity fixed 2026-10-18)",
+    "verify_status": "primary-verified-2026-12-30",
     "note": "Policy updated 2026-05-14: AI writing-assistance disclosure no longer required (research-use still must be described in Methods). D3 2->1; CA 10->11."
   },
   "jsonld": {
@@ -72,7 +72,7 @@
       "@type": "Dataset",
       "name": "The Calibrated Authority Index",
       "url": "https://calibrated-authority.chrishuberreitz.com",
-      "version": "2026-12-29",
+      "version": "2026-12-30",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     "license": "https://creativecommons.org/licenses/by/4.0/"
